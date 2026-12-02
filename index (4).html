@@ -91,6 +91,96 @@ button{cursor:pointer;}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
 .pad{padding:22px;}
 
+.rv-type{display:flex;gap:8px;margin-top:14px;justify-content:center;}
+.rv-type input{flex:1;max-width:340px;font-size:15px;padding:9px 12px;border:1px solid #E7DCC9;border-radius:10px;font-family:inherit;outline:none;text-align:center;}
+.rv-type input:focus{border-color:#E6B67F;box-shadow:0 0 0 3px rgba(230,182,127,.15);}
+.rv-fb{font-size:13px;font-weight:700;margin-bottom:10px;}
+.rv-fb.ok{color:#1F7A4F;} .rv-fb.no{color:#B04A2C;}
+.bt-preview{font-size:12.5px;color:#7A736A;background:#FBF8F3;border:1px dashed #EADFCE;border-radius:10px;padding:8px 10px;}
+#hsKp,#hsReason{border:1px solid #E8DDCB;border-radius:10px;padding:9px 10px;background:#fff;font:inherit;font-size:13px;color:#3A3733;}
+.tagpick{border:1px solid #E8DDCB;border-radius:10px;background:#fff;padding:8px;}
+.tp-chips{display:flex;flex-wrap:wrap;gap:6px;max-height:132px;overflow:auto;margin-bottom:6px;}
+.tp-chip{border:1px solid #E9DCC8;background:#FFFDF9;color:#7A7167;border-radius:14px;padding:4px 10px;font-size:12px;cursor:pointer;font-family:inherit;}
+.tp-chip.on{background:#FFE9C7;border-color:#F0C888;color:#8A5A16;font-weight:600;}
+.tp-new{border:none;border-top:1px dashed #EDE3D4;width:100%;padding:6px 2px 0;font:inherit;font-size:12.5px;outline:none;background:transparent;}
+.hs-row{display:flex;gap:10px;margin-bottom:10px;}
+.hs-row input{flex:1;}.typo-grid{display:flex;flex-direction:column;gap:4px;}
+.typo-card{background:#fff;border:1px solid #EEE3D4;border-radius:9px;padding:3px 10px;display:flex;gap:8px;align-items:center;box-shadow:none;}
+.typo-card.sel{border-color:#E9B24E;background:#FFFCF5;}
+.ty-check{width:16px;height:16px;accent-color:#E9B24E;cursor:pointer;flex:0 0 auto;}
+.ty-word{font-size:18px;font-weight:800;letter-spacing:1.5px;color:#3A3733;min-width:78px;line-height:1.3;}
+.ty-pin{font-size:11.5px;color:#8A7C68;letter-spacing:.4px;min-width:94px;line-height:1.3;}
+.ty-meta{flex:1;display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-width:0;}
+.ty-d{font-size:11px;color:#9C9285;}
+.ty-note{color:#B58A3C;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ty-acts{display:flex;gap:4px;flex-wrap:nowrap;flex:0 0 auto;}
+.ty-acts .btn.sm{padding:2px 7px;font-size:11.5px;line-height:1.5;}
+.chip.ty-st{border:1px solid #EFE2CE;cursor:pointer;font-family:inherit;flex:0 0 auto;font-size:11px;padding:2px 8px;}
+.chip.ty-st.on{background:#E7F6EC;color:#1F7A4F;border-color:#C7E8D2;}
+@media (max-width:760px){
+  .typo-card{flex-wrap:wrap;}
+  .ty-word{min-width:auto;} .ty-pin{min-width:auto;}
+  .ty-meta{flex:1 1 100%;order:5;}
+  .ty-acts{order:6;margin-left:auto;}
+}
+.typo-empty{grid-column:1/-1;text-align:center;color:#A69E93;font-size:13px;padding:26px;}
+.ty-q{background:#FFFDF9;border:1px solid #F0E5D6;border-radius:12px;padding:12px 14px;margin-bottom:10px;}
+.ty-q .pin{font-size:18px;letter-spacing:2px;color:#4B473F;font-weight:600;}
+.ty-q input{margin-top:8px;font-size:19px;letter-spacing:3px;padding:8px 10px;border:1px solid #E8DDCB;border-radius:10px;width:100%;font-family:inherit;}
+.ty-q .res{margin-top:6px;font-size:12.5px;}
+.ty-q .res.ok{color:#1F7A4F;} .ty-q .res.no{color:#B04A2C;}
+.ty-hist{font-size:13px;line-height:1.9;}
+.ty-hist b{display:inline-block;min-width:92px;}
+
+.ty-lib-inp{flex:1;min-width:120px;border:1px solid #E8DDCB;border-radius:8px;padding:6px 9px;font:inherit;font-size:13px;background:#fff;}
+.ty-lib-list{display:flex;flex-direction:column;gap:8px;}
+.ty-lib-row{display:flex;align-items:center;gap:10px;border:1px solid #EEE3D4;border-radius:10px;padding:8px 12px;background:#FFFDF9;}
+.ty-lib-name{font-weight:700;font-size:14px;flex:1;color:#3A3733;}
+.ty-round-lab{display:inline-flex;align-items:center;gap:2px;color:#9C9285;}
+.ty-round{font-family:inherit;font-size:11px;border:1px solid #E9DCC8;border-radius:6px;padding:1px 3px;background:#FFFDF9;color:#6B635A;cursor:pointer;}
+.ty-summary{font-size:13px;color:#7A7167;margin:-6px 0 14px;}
+.ty-summary b{color:#B47818;}
+.ty-mastered-head{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:18px 0 8px;padding:8px 12px;background:#F3FAF5;border:1px solid #D7EDDA;border-radius:10px;font-size:13.5px;color:#24663F;font-weight:600;}
+.typo-card.mst{background:#FAFDFA;border-color:#E1EFE4;}
+.typo-card.mst .ty-word{color:#2A6B45;}
+#printArea{display:none;}
+@media print{
+  @page{ size:A4 portrait; margin:9mm 9mm; }
+  body > *:not(#printArea){ display:none !important; }
+  #printArea{ display:block !important; font-size:12pt; color:#000; }
+  .ps-head{margin-bottom:4mm;}
+  .ps-title{font-size:15pt;font-weight:800;text-align:center;color:#000;margin:0;}
+  .ps-sub{font-size:9pt;text-align:center;margin-top:1.5mm;}
+  .ps-grid{display:grid;gap:2mm 2.5mm;align-items:start;}
+  .ps-rows{display:flex;flex-direction:column;gap:2mm;}
+  .ps-row{display:grid;gap:2.5mm;align-items:start;}
+  .ps-cell{break-inside:avoid;text-align:center;}
+  .ps-pin{font-size:12pt;letter-spacing:.6pt;margin-bottom:.6mm;font-weight:500;line-height:1.1;}
+  .ps-boxes{display:flex;justify-content:center;gap:.6mm;}
+  .ps-box{position:relative;width:11mm;height:11mm;border:.45mm solid #333;box-sizing:border-box;}
+  .ps-box::before{content:'';position:absolute;left:0;right:0;top:50%;border-top:.3mm dashed #9a9a9a;}
+  .ps-box::after{content:'';position:absolute;top:0;bottom:0;left:50%;border-left:.3mm dashed #9a9a9a;}
+  .ps-fix{margin-top:4mm;border-top:.4mm solid #bbb;padding-top:2.5mm;}
+  .ps-fix-title{font-size:10pt;margin-bottom:2mm;color:#333;}
+  .ps-fix-row{display:flex;gap:.6mm;margin-bottom:1.8mm;}
+  .ps-foot{font-size:8pt;color:#555;text-align:center;margin-top:3mm;}
+}
+}
+.hs-group{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px;}
+.hs-lbl{font-size:12px;color:#8A8278;white-space:nowrap;padding-top:5px;min-width:74px;}
+.hs-chips{display:flex;flex-wrap:wrap;gap:6px;flex:1;}
+
+.hs-result{display:grid;gap:8px;}
+.hs-item{background:#FFFDF9;border:1px solid #F0E5D6;border-radius:12px;padding:10px 12px;}
+.hs-top{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:6px;}
+.hs-q{font-size:14px;line-height:1.7;color:#3A3733;}
+.hs-a{font-size:12.5px;color:#1F7A4F;margin-top:4px;}
+.hs-empty{font-size:12.5px;color:#A69E93;padding:10px;text-align:center;}
+.hs-more{font-size:11.5px;color:#B3AA9C;text-align:right;}
+.chip.kp{background:#FFF1D8;color:#94651F;border-color:#F0DDB6;}
+.chip.why{background:#FFEFF0;color:#A4515A;border-color:#F2D3D6;}
+.mtags{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 2px;}
+@media (max-width:760px){.hs-row{flex-wrap:wrap;}.hs-lbl{min-width:100%;}}
 .btn{
   border:1px solid transparent;border-radius:12px;padding:9px 16px;font-size:14px;
   transition:.18s;background:#fff;border-color:var(--line);color:#5D574F;
@@ -233,6 +323,11 @@ button{cursor:pointer;}
 .memo-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px;}
 .memo-lab{font-size:11.5px;color:#A69E93;letter-spacing:.5px;}
 .memo-chip{font-size:11.5px;padding:2px 9px;border-radius:20px;background:#FFF0CF;color:#9A7325;border:1px solid #F2DFAE;}
+.memo-none{font-size:11.5px;color:#B3AA9C;}
+.memo-edit{display:flex;gap:8px;align-items:center;margin-bottom:10px;}
+.memo-edit input{flex:1;min-width:0;font-size:12.5px;padding:7px 10px;border:1px solid #E7DCC9;border-radius:9px;background:#FFFDF8;font-family:inherit;outline:none;}
+.memo-edit input:focus{border-color:#E6B67F;box-shadow:0 0 0 3px rgba(230,182,127,.15);}
+.hl:hover{filter:brightness(.94);}
 .vn-tip{font-size:11.5px;color:#A69E93;margin-top:8px;}
 .vtabs{display:flex;gap:8px;margin:4px 0 14px;border-bottom:1px dashed #EEE3D3;padding-bottom:10px;}
 .vtab{border:1px solid #EADFCE;background:#FFFDF8;color:#7A736A;border-radius:10px;padding:7px 13px;font-size:13px;cursor:pointer;font-family:inherit;}
@@ -394,6 +489,7 @@ button{cursor:pointer;}
       <button data-view="history">🏛 History</button>
       <button data-view="science">🔬 Science</button>
       <button data-view="mistakes">📕 Mistakes</button>
+      <button data-view="typos">✍️ 错别字</button>
     </nav>
     <div class="tools">
       <button class="icon-btn" id="btnExport" title="Export all notes and mistakes as a backup">⬇️</button>
@@ -413,6 +509,7 @@ button{cursor:pointer;}
       <div class="hero-actions">
         <button class="btn primary" data-practice="chinese">✏️ Practise Chinese notes</button>
         <button class="btn ghost" data-goto="mistakes">📕 Review mistakes</button>
+        <button class="btn ghost" data-goto="typos">✍️ 错别字默写</button>
         <button class="btn ghost" data-add="chinese">＋ Add a note</button>
       </div>
     </div>
@@ -425,6 +522,18 @@ button{cursor:pointer;}
     </div>
 
     <div class="subject-grid" id="homeSubjects"></div>
+
+    <div class="card pad" id="homeSearchCard">
+      <div class="section-title" style="font-size:17px;">🔎 Find a mistake by knowledge point or reason</div>
+      <p style="font-size:12.5px;color:var(--muted);margin:0 0 10px;">按知识点、错误原因或题目关键词，从错题本里快速找出某类题。</p>
+      <div class="hs-row">
+        <input type="search" id="hsText" placeholder="题目关键词…">
+        <button class="btn sm ghost" id="hsClear" type="button">✕ 清空筛选</button>
+      </div>
+      <div class="hs-group"><span class="hs-lbl">📘 知识点</span><div class="hs-chips" id="hsKp"></div></div>
+      <div class="hs-group"><span class="hs-lbl">⚠️ 错误原因</span><div class="hs-chips" id="hsReason"></div></div>
+      <div id="hsResult" class="hs-result"></div>
+    </div>
 
     <div class="today-grid">
       <div class="card pad">
@@ -530,12 +639,63 @@ button{cursor:pointer;}
         <option value="mastered">Mastered</option>
       </select>
       <input type="search" id="misSearch" placeholder="Search questions…">
+      <button class="btn ghost" id="btnAddMistake">＋ Add mistake</button>
+      <button class="btn ghost" id="btnBatchMistake">📋 Batch paste</button>
+      <button class="btn ghost" id="btnImportFile">📄 Import Word / PDF</button>
       <button class="btn primary" id="btnReviewMode">▶️ Start review</button>
     </div>
 
     <div class="mistake-grid" id="mistakeList"></div>
   </section>
+
+  <!-- ===== 错别字（看拼音写汉字） ===== -->
+  <section class="view" id="view-typos">
+    <div class="section-title">✍️ 错别字字库</div>
+    <p class="section-sub">把常写错的字词收进来，勾选任意词语，用“看拼音写汉字”默写；每次默写日期、是否掌握、默错几次都会记录下来。</p>
+    <div class="ty-summary" id="typoSummary">本词库共 0 个词、0 个字</div>
+
+    <div class="stats" style="grid-template-columns:repeat(4,1fr);">
+      <div class="stat c1"><div class="bar"></div><div class="num" id="tyTotal">0</div><div class="lbl">字词总数</div></div>
+      <div class="stat c2"><div class="bar"></div><div class="num" id="tyTodo">0</div><div class="lbl">未掌握</div></div>
+      <div class="stat c3"><div class="bar"></div><div class="num" id="tyDone">0</div><div class="lbl">已掌握</div></div>
+      <div class="stat c4"><div class="bar"></div><div class="num" id="tyWrong">0</div><div class="lbl">累计默错</div></div>
+    </div>
+
+    <div class="toolbar">
+      <select id="typoLibSelect" style="min-width:130px;"></select>
+      <button class="btn ghost" id="btnTypoLibNew">＋ 词库</button>
+      <button class="btn ghost" id="btnTypoLibManage" title="重命名或删除词库">⚙</button>
+      <input type="search" id="typoSearch" placeholder="搜索字词 / 拼音…">
+      <select id="typoRoundFilter" title="按第几次默错筛选">
+        <option value="all">全部默错次数</option>
+        <option value="0">第 0 次（还没默错）</option>
+        <option value="1">第 1 次默错</option>
+        <option value="2">第 2 次默错</option>
+        <option value="3">第 3 次默错</option>
+        <option value="4">第 4 次默错</option>
+        <option value="5">第 5 次默错</option>
+      </select>
+      <button class="btn ghost" id="btnTypoAdd">＋ 添加字词</button>
+      <button class="btn ghost" id="btnTypoBatch">📋 批量添加</button>
+      <button class="btn ghost" id="btnTypoSelAll">全选</button>
+      <button class="btn ghost" id="btnTypoSelNone">清空选择</button>
+      <button class="btn primary" id="btnTypoQuiz">✏️ 看拼音写汉字</button>
+      <button class="btn ghost" id="btnTypoPrint">🖨️ 打印默写纸</button>
+      <button class="btn ghost" id="btnTypoMasterList">📚 已掌握词库</button>
+      <button class="btn ghost" id="btnTypoBatchRound">🎯 批量设默错次数</button>
+    </div>
+
+    <div class="typo-grid" id="typoList"></div>
+
+    <div class="ty-mastered-head">
+      <span>✅ 已掌握词库（<b id="tyMasteredCount">0</b>）</span>
+      <button class="btn sm ghost" id="btnToggleMastered">收起</button>
+    </div>
+    <div class="typo-grid" id="typoMastered" style="margin-bottom:8px;"></div>
+  </section>
 </div>
+
+<div id="printArea"></div>
 
 <!-- ===== Modal ===== -->
 <div class="mask" id="mask">
@@ -697,36 +857,197 @@ const SUBJECT_KEYS = Object.keys(SUBJECTS);
 /* The one note that ships with the page: the 《星际动物园》 worksheet, with answers. */
 const DEFAULT_NOTES = [
   {
+    id: 'seed-sci-viruses',
+    subject: 'science',
+    title: 'Unit 2 — Viruses (Chapter 2 · Lesson 1)',
+    source: "Science notes · Unit 2 (Ian's notes)",
+    date: '2026-11-26',
+    tags: 'viruses, bacteria, bacteriophage, gene therapy, vaccines, host cell',
+    keyTerms: 'protein coat|inner core of genetic material|host cell|unique surface proteins|assemble into new viruses|gene therapy|messenger service|weakened or dead viruses|Vaccines|bacteriophage|nanometers|treat and prevent illnesses',
+    content: `CHAPTER 2 · LESSON 1 — VIRUSES
+Source: Textbook Unit 2 — Viruses, Bacteria, Protists, and Fungi, pages 40–45.
+
+WHAT IS A VIRUS?
+A virus is a tiny, nonliving particle that enters and reproduces inside a living cell. A virus has a protein coat that protects an inner core of genetic material, and it cannot reproduce on its own.
+
+WHY VIRUSES ARE CONSIDERED NON-LIVING
+Viruses lack most of the characteristics of living things. They are not cells and do not use their own energy to grow or to respond to their surroundings. Viruses also cannot make food, take in food, or produce wastes. Although viruses can multiply like organisms, they can only do so when they are inside a living cell. A virus acts like a parasite: almost all viruses destroy the cells in which they multiply.
+
+SHAPES AND SIZES
+Viruses vary widely in shape. A bacteriophage is a virus that infects bacteria (a "bacteria eater"); some viruses even have complex, robotlike shapes. Viruses are smaller than cells and cannot be seen with normal microscopes. They are measured in nanometers (nm), where one nm is 1 billionth of a meter. The smallest viruses are about 20 nm and the largest more than 200 nm.
+
+NAMING VIRUSES
+Because a virus is not an organism, viruses do not use the two-part scientific naming system. Some viruses, such as the poliovirus, are named after the disease they cause; others are named for the area where they were discovered.
+
+HOW VIRUSES MULTIPLY
+After a virus attaches to a host cell, it enters the cell. Once inside, the virus's genetic material takes over many of the cell's functions. It instructs the cell to produce the virus's proteins and genetic material. These proteins and genetic material then assemble into new viruses. Some viruses take over cell functions immediately, while other viruses wait for a while.
+
+THE STRUCTURE OF VIRUSES
+Although viruses have many different shapes and sizes, they all have a similar structure. All viruses have two basic parts: an inner core of genetic material and a protein coat that protects the virus. The genetic material contains the instructions for making new viruses.
+
+SURFACE PROTEINS AND INVADING A HOST CELL
+Each virus contains unique surface proteins, and these surface proteins play an important role during the invasion of a host cell. The shape of the surface proteins allows a virus to attach only to certain cells in the host. Like keys, a virus's proteins fit only into specific "locks," or proteins, on the surface of a host's cells. So a particular virus can attach only to one or a few types of host cells. Example: most cold viruses infect cells only in the nose and throat of humans, because those cells have proteins whose shape complements the proteins on cold viruses. Some viruses are surrounded by an outer membrane envelope.
+
+HOW VIRUSES INTERACT WITH THE LIVING WORLD
+Though viruses can cause disease, they can also be used to treat and prevent illnesses.
+
+Viruses and disease: some viral diseases, such as colds, are mild and pass through the body quickly. Others, such as human immunodeficiency virus (HIV), have serious and lasting effects. Viruses also cause diseases in organisms other than humans — for example, the apple mosaic virus makes apple trees produce less fruit, and dogs and cats can get deadly viral diseases such as rabies and distemper.
+
+Gene therapy: in gene therapy, scientists take advantage of a virus's ability to enter a host cell. They use the virus as a "messenger service" to deliver genetic material to cells that need it. Studies are being done to treat disorders and diseases such as hemophilia, hereditary blindness and immune deficiencies.
+
+Vaccines: a vaccine is a substance introduced into the body to help produce chemicals that destroy specific viruses. A vaccine may be made from weakened or dead viruses; because they are weakened or dead, they do not cause disease. Instead, they activate the body's natural defenses, so that if that virus ever invades the body it is destroyed before it can make you sick.
+Vaccine process: isolate the disease-causing virus → weaken or kill it by heat and prepare a vaccine → inject the weakened virus during vaccination → the body prepares defenses against the virus → the body can now resist infection by the disease-causing virus.
+
+BIG IDEA
+A virus is a nonliving particle with a protein coat and an inner core of genetic material. It can multiply only inside a living host cell. Its surface proteins match specific host cell proteins (lock-and-key), so it can invade only certain host cells. Viruses can cause disease, but they are also used in gene therapy and vaccines to treat and prevent illnesses.
+
+CHECK YOURSELF
+1. How do the surface proteins on a virus help it invade a host cell? Each virus has unique surface proteins; their shape lets the virus attach only to certain host cells, like a key fitting one lock. That attachment is the first step of invasion.
+2. Could viruses have existed on Earth before organisms appeared? No. Viruses cannot reproduce on their own; they need a living host cell's materials and machinery to make new viruses, so they could not multiply before living organisms existed.
+3. Why does dengue fever only occur in warm places? The dengue virus is spread by mosquitoes, and mosquitoes cannot transmit it below 16°C. Warm places stay above 16°C, so the mosquito vector can live and spread the virus there.
+4. How could an influenza virus reach South America from Africa within a few days? Through rapid human travel. Infected people carried the virus by airplane, and influenza spreads from person to person, so a traveller can move the virus thousands of kilometres in a day or two.`,
+    cloze: [
+      { q:'A virus is a tiny, ＿＿ particle that enters and reproduces inside a living cell.', a:['nonliving','non-living'], why:'病毒是微小的非生命颗粒，只能寄生在活细胞里复制。' },
+      { q:'A virus has a ＿＿ that protects an inner core of genetic material.', a:['protein coat'], why:'protein coat 蛋白质外壳，保护内部遗传物质核心。' },
+      { q:'Viruses cannot ＿＿ on their own; they need a living cell.', a:['reproduce','multiply'], why:'病毒不能独立繁殖，必须进入活细胞。' },
+      { q:'A virus acts like a ＿＿: it destroys the cells in which it multiplies.', a:['parasite'], why:'病毒像寄生虫一样，靠宿主细胞生存并破坏它。' },
+      { q:'A ＿＿ is a virus that infects bacteria (a "bacteria eater").', a:['bacteriophage'], why:'bacteriophage 噬菌体，专门感染细菌的病毒。' },
+      { q:'Viruses are measured in ＿＿; one is 1 billionth of a meter.', a:['nanometers','nanometre','nm'], why:'nanometer 纳米，1 nm = 十亿分之一米。' },
+      { q:'After a virus attaches to a ＿＿, it enters the cell.', a:['host cell'], why:'host cell 宿主细胞，病毒寄生的对象。' },
+      { q:'Inside the cell, the virus\'s ＿＿ takes over many of the cell\'s functions.', a:['genetic material'], why:'遗传物质接管细胞功能，指令细胞制造病毒的蛋白质和遗传物质。' },
+      { q:'The cell is instructed to produce the virus\'s proteins and ＿＿.', a:['genetic material'], why:'蛋白质与遗传物质组装成新病毒。' },
+      { q:'These proteins and genetic material then ＿＿ into new viruses.', a:['assemble'], why:'assemble 组装：新零件拼成完整的新病毒。' },
+      { q:'All viruses have two basic parts: an inner core of genetic material and a ＿＿ coat.', a:['protein'], why:'结构只有两部分：遗传物质核心 + 蛋白质外壳。' },
+      { q:'A virus\'s surface proteins let it attach only to ＿＿ cells in the host.', a:['certain','specific'], why:'表面蛋白像钥匙，只能插进特定细胞的“锁”。' },
+      { q:'In ＿＿ therapy, a virus is used as a "messenger service" to deliver genetic material.', a:['gene'], why:'gene therapy 基因治疗，用病毒把遗传物质送进需要它的细胞。' },
+      { q:'A vaccine may be made from ＿＿ or dead viruses.', a:['weakened','weakened or dead'], why:'疫苗用减毒或灭活的病毒，不会致病，却能激活身体防御。' },
+      { q:'After vaccination the body can ＿＿ infection by the disease-causing virus.', a:['resist'], why:'身体产生防御，能抵抗真正致病的病毒。' }
+    ]
+  },
+
+  {
     id: 'seed-xingji',
     subject: 'chinese',
     title: '《星际动物园》学习笔记',
-    source: '课堂笔记 / 老师讲义',
-    date: '2026-11-21',
-    tags: '科幻小说 星新一 阅读理解 结尾反转 人类中心主义',
-    keyTerms: '科幻小说 星新一 人物 情节 环境 宇宙币 地球人 最好看 人类中心主义 宇宙意识 谦逊',
-    content:
-      '【文学常识】\n' +
-      '1. 体裁：科幻小说。作者：星新一，日本著名科幻作家，擅长用短小精巧的故事写出社会的荒诞与哲理。\n' +
-      '2. 小说三要素：人物、情节、环境。人物是故事的承担者，情节推动故事发展，环境交代人物活动的背景。\n' +
-      '3. “宇宙币”：宇宙间通用的货币，是各星球之间买卖、交易用的钱。地球人用它买门票进“动物园”参观，说明星际之间已经有了商业往来；也让读者以为地球人是“顾客”“参观者”，为结尾的反转埋下伏笔。\n' +
-      '\n【核心句与结尾】\n' +
-      '4. 地球人说：“这是我们参观过的最好的动物园……”结尾小马蜘蛛也说：“那是我参观过的最好看的动物园……”\n' +
-      '两句话句式对称、互相呼应，却构成了强烈的反转。真相是：被关在园子里、被观赏的“动物”，正是地球人自己。地球人以为自己在看动物，其实自己才是展品。\n' +
-      '所以“谁在参观谁”“谁是宇宙的主宰”，答案被彻底颠倒：人类并不是宇宙的中心，更没有资格把别的星球的生命当作“动物”来观赏。\n' +
-      '这篇科幻小说富有哲理，它以独特的视角，反映了人类的自大与偏见（人类中心主义的荒谬）。地球人把其他星球上的人看作动物，其他星球上的人把地球人看作动物，这是作家宇宙意识的体现：提醒人类放下傲慢，以平等的眼光看待其他生命与文明。\n' +
-      '\n【道理】\n' +
-      '5. 不要以自我为中心、傲慢地看待“他者”；换个角度看世界，尊重与自己不同的生命和文明；人类在宇宙中只是普通一员，应保持谦逊与好奇。',
+    source: '课文《星际动物园》· 作业批改整理',
+    date: '2026-11-27',
+    tags: '科幻小说 爱德华·霍克 阅读理解 结尾反转 人类中心主义 幸运的副产品',
+    keyTerms: '科幻小说 | 爱德华·霍克 | 钱云华 | 人物、情节、环境 | 稀世珍宝 | 鲜为人知 | 不惜重金 | 一饱眼福 | 稀奇古怪 | 宇宙币 | 最好的动物园 | 最好看 | 被参观的动物 | 人类中心主义 | 宇宙意识 | 平等 | 谦逊 | 幸运的副产品 | 星新一 | 核武器 | 被迫开放 | 沟通困境',
+    content: `【一、文学常识】
+体裁：科幻小说。
+作者：爱德华·霍克（美国），译者：钱云华。
+小说三要素：人物、情节、环境。
+故事有两条线索：地球线——雨果教授带着“星际动物园”每年到地球巡展；卡安星球线——马蛛人一家看完“地球动物园”后回家。
+
+【二、词语积累】
+稀世珍宝：世上极少见的宝物。“稀”是“少、不多”的意思。
+鲜为人知：很少被人知道。近义词：不为人知；反义词：众所周知。
+不惜重金：不吝惜巨额的钱财。
+一饱眼福：看到珍奇美好的东西，大开眼界。
+稀奇古怪：稀少而奇怪，不同寻常。
+峥嵘岁月：不平凡、值得回忆的岁月。
+熟悉：近义词“熟知”；反义词“陌生”。
+尖厉刺耳：声音又尖又响，听着难受。
+
+【三、情节梳理】
+1. 8月23日，雨果教授的银色宇宙飞船降落芝加哥，一年只来一次，只停六个小时。
+2. 地球人天没亮就排起长队，每人交一美元，进“动物园”参观笼子里的马蛛人。
+3. 地球人看得既惊恐又着迷：马蛛人个子像马，跑起来却像蜘蛛，还用高频的声音不停说话。
+4. 六小时结束，飞船离开。教授预告明年还来，并要去纽约、伦敦、巴黎、罗马、香港、东京。
+5. 反转：马蛛人回到卡安星球的家。小马蛛人说“有一个叫‘地球’的地方最好玩了”“那是我看过的最好的动物……”——原来地球人自己才是被关在“动物园”里观看的展品。
+
+【四、结尾深意（重点）】
+1. 句式对称：地球人说“这是我们参观过的最好的动物园”，小马蛛人说“那是我参观过的最好看的动物园”。
+2. 视角反转：地球人以为自己在看动物，其实自己才是被参观的动物。
+3. 谁在参观谁？谁是宇宙的主宰？——没有谁是宇宙的中心，立场决定眼光。
+4. 讽刺人类中心主义：人类把别的星球的生命当作“动物”来观赏，这种自大与偏见十分荒谬。
+5. 宇宙意识：宇宙中的文明应平等相待，人类只是宇宙中的普通一员，要保持谦逊。
+
+【五、主旨与道理】
+不要以自我为中心、傲慢地看待“他者”；学会换位思考，尊重与自己不同的生命和文明；人类在宇宙中并不特殊，应保持谦逊与好奇。
+
+【六、延伸阅读《幸运的副产品》（星新一）】
+1. 情节链：“文明侦查卫星”发现地球核爆炸 → 宇宙联盟派使团到地球会谈 → 双方进行会谈（使团追问核武器用途）→ 地球被迫开放，加入宇宙联盟 → 地球人环游宇宙，处处遭遇偏见和“行星检查” → 地球方面研究解释的答案 → 使团等待地球解释。
+2. 题目理解：核武器本是人类自相残杀的凶器，却意外带来外星文明介入、地球战争结束、地球被迫开放——成了“幸运的副产品”，题目带着强烈的反讽。
+3. 结尾“却依然没有结果”不能改成大团圆：原文留下悬念，突出文明之间根深蒂固的误解与沟通困境；改成“研究成功、得到认可”会削弱讽刺力量，变成俗套的圆满结局。
+
+【七、答题要点（本课作业）】
+1. “稀世珍宝”的“稀”＝少，不多。
+2. 加点词使用不当的是“不惜重金买一件玩具”——大词小用，买玩具谈不上“重金”。
+3. 文中有两个“动物园”：地球上的星际动物园，以及卡安星球上马蛛人观看地球人的动物园；因为 narrative 视角反转，双方互把对方当展品。
+4. 与现实动物园的相同处：都有“观察者—被观察者”的关系，都要买票、围观、把对方当作展品，都以自我为中心打量对方。
+5. 本质不同：现实动物园里人是观察者、动物是被观察者；《星际动物园》里人类成了被观察、被观赏的对象，说明人类并非宇宙中心。
+`,
     cloze: [
-      { q:'《星际动物园》这篇课文的体裁是＿＿。', a:['科幻小说','小说'], why:'体裁：科幻小说。全文用星际旅行的想象写出人类的自大与偏见。' },
-      { q:'《星际动物园》的作者是日本科幻作家＿＿。', a:['星新一'], why:'星新一擅长用短小精巧的科幻故事讲哲理。' },
-      { q:'小说三要素是人物、情节和＿＿。', a:['环境'], why:'人物、情节、环境是小说的三要素：人物承担故事，情节推动发展，环境提供背景。' },
-      { q:'小说三要素中，负责安排事件、推动故事发展的是＿＿。', a:['情节'], why:'情节是故事中事件的发展过程，人物的性格也在情节里显现。' },
-      { q:'星际之间通用的货币叫“＿＿”，地球人用它买动物园的门票。', a:['宇宙币'], why:'“宇宙币”说明星际之间已有商业往来，也让读者以为地球人是来参观的顾客。' },
-      { q:'结尾小马蜘蛛说：“那是我参观过的＿＿的动物园。”', a:['最好看','最好看的'], why:'这句与地球人的“最好的动物园”句式对称，构成反转。' },
-      { q:'结尾的反转揭示：被关在园里、被参观的“动物”其实是＿＿。', a:['地球人','人类'], why:'地球人以为自己在看动物，其实自己才是展品。谁在参观谁被彻底颠倒。' },
-      { q:'文章借“谁在参观谁”的颠倒，讽刺了人类的＿＿主义。', a:['人类中心','人类中心主义'], why:'人类自以为宇宙的中心，把别的星球生命当作动物，这正是人类中心主义的荒谬。' },
-      { q:'作者在结尾体现出的宇宙意识，是提醒人类不要把自己当作宇宙的＿＿。', a:['主宰','中心'], why:'人类只是宇宙中的普通一员，没有资格主宰或观赏其他生命。' },
-      { q:'从文中得到的道理是：人类应保持＿＿与好奇，平等看待不同的生命与文明。', a:['谦逊','谦虚'], why:'放下傲慢，换个角度看世界，尊重与自己不同的生命和文明。' }
+      { q:'《星际动物园》的体裁是＿＿。', a:['科幻小说','小说'], why:'用星际旅行的想象写人类的自大与偏见，属于科幻小说。' },
+      { q:'《星际动物园》的作者是美国作家＿＿，译者是钱云华。', a:['爱德华·霍克','爱德华霍克','霍克'], why:'【美】爱德华·霍克 著，钱云华 译。' },
+      { q:'小说的三要素是人物、情节和＿＿。', a:['环境'], why:'人物、情节、环境是小说的三要素。' },
+      { q:'“稀世珍宝”的“稀”意思是＿＿，不多。', a:['少'], why:'稀＝少、不多；稀世珍宝＝世上极少见的宝物。' },
+      { q:'“鲜为人知”的近义词是“不为人知”，反义词是＿＿。', a:['众所周知'], why:'鲜为人知＝很少被人知道；反义为众所周知。' },
+      { q:'“熟悉”的近义词是“熟知”，反义词是＿＿。', a:['陌生'], why:'熟悉↔陌生。' },
+      { q:'“＿＿”指不吝惜巨额的钱财。', a:['不惜重金'], why:'不惜重金＝不吝惜巨额钱财；用它买一件玩具属于大词小用。' },
+      { q:'“＿＿”指看到珍奇美好的东西，大开眼界。', a:['一饱眼福'], why:'一饱眼福：看够了、看足了美好的东西。' },
+      { q:'星际动物园的门票是每人一＿＿。', a:['美元','元'], why:'地球人交一美元进园参观。' },
+      { q:'马蛛人使用的货币叫“＿＿”，地球人用的是美元。', a:['宇宙币','考默克'], why:'原文译作“宇宙币”（英文原文为考默克），说明星际之间已有商业往来。' },
+      { q:'飞船在地球只停留＿＿个小时。', a:['六','6','六个'], why:'雨果教授反复强调“只停留六个小时”，制造紧张与围观热潮。' },
+      { q:'地球人看到马蛛人的反应是既＿＿又着迷。', a:['惊恐','害怕'], why:'“这些奇形怪状的生物令他们既惊恐又着迷”。' },
+      { q:'结尾小马蛛人说：“那是我参观过的＿＿的动物园。”', a:['最好看','最好看的'], why:'与地球人说的“最好的动物园”句式对称，构成反转。' },
+      { q:'结尾的反转揭示：被关在笼子里、被参观的“动物”其实是＿＿。', a:['地球人','人类'], why:'地球人以为自己在看动物，其实自己才是展品。' },
+      { q:'文章借“谁在参观谁”的颠倒，讽刺了人类的＿＿主义。', a:['人类中心','人类中心主义'], why:'人类自以为是宇宙中心，把别的星球的生命当作动物观赏。' },
+      { q:'作者的宇宙意识提醒人类：不要把自己当作宇宙的＿＿，要平等看待其他文明。', a:['主宰','中心'], why:'人类只是宇宙中的普通一员。' },
+      { q:'从文中得到的道理：人类应保持＿＿与好奇，尊重不同的生命与文明。', a:['谦逊','谦虚'], why:'放下傲慢，换位思考。' },
+      { q:'《幸运的副产品》的作者是日本科幻作家＿＿。', a:['星新一'], why:'星新一擅长用短小的科幻故事揭示社会与人性。' },
+      { q:'《幸运的副产品》中，人类互相残杀的＿＿，意外促成了外星文明介入和地球开放。', a:['核武器'], why:'核武器成了带来和平与开放的“幸运的副产品”，这是强烈的反讽。' },
+      { q:'《幸运的副产品》结尾“却依然没有结果”，突出了文明之间的误解与＿＿困境。', a:['沟通','交流'], why:'沟通困境是全文的核心讽刺，改成大团圆会削弱主题。' }
+    ]
+  },
+  {
+    id: 'seed-eyes',
+    subject: 'chinese',
+    title: '《带上她的眼睛》学习笔记',
+    source: '课文自主学习 · 作业批改整理',
+    date: '2026-11-30',
+    tags: '科幻小说 刘慈欣 落日六号 地心 传感眼镜 领航员 情感基调',
+    keyTerms: '刘慈欣 | 科幻小说 | 传感眼镜 | 落日六号 | 地心 | 领航员 | 草原 | 希望 | 孤独 | 惋惜 | 同情 | 震撼 | 吝啬 | 挑剔 | 辐射',
+    content: `【一、文学常识】
+体裁：科幻小说。作者：刘慈欣，中国著名科幻作家。
+
+【二、情节梳理】
+1. “我”带上一副传感眼镜，替一位被困的地航员去草原“度假”，通过她的眼睛看地面世界。
+2. 她通过眼镜看到小花、溪水、微风、月亮，对草原上的一切都极度兴奋、留恋，反应远超普通人。
+3. 真相：她是“落日六号”地航飞船的领航员。飞船出事故后永久沉入地心，再也无法返回地面。
+4. 她通过“眼睛”看到的草原，是她生命中最后的希望与美好记忆。
+
+【三、人物与情感】
+1. 她：长期被困在地心，内心孤独，却始终对地面世界满怀渴望与热爱，性格坚强。
+2. “我”：起初不理解她为什么对普通景物反应那么大，得知真相后感到同情、震撼与惋惜。
+3. 整体情感基调：惋惜、同情、震撼、悲壮；小说唤起读者重新珍惜身边普通的生命与自然。
+
+【四、重点字词与错题】
+1. 吟：读 yín（不要读成 nínɡ）；停泊：bó；朦胧；点缀；真挚；震撼。
+2. 吝啬：过分爱惜自己的财物，舍不得用、舍不得给；不是“自私”。
+3. 挑剔：在细节上过于苛刻。
+4. 中子：电中性的亚原子粒子；中微子：质量极小、不带电荷的基本粒子；铁镍：铁和镍组成的合金；辐射：能量或粒子向周围发射、传播的过程。
+
+【五、主旨与道理】
+珍惜身边看似普通的美好；理解他人的孤独与困境；即使身处绝境，也要保持对生活的热爱与期待。`,
+    cloze: [
+      { q:'《带上她的眼睛》的体裁是＿＿小说。', a:['科幻'], why:'用科幻想象写困境中的生命与情感。' },
+      { q:'《带上她的眼睛》的作者是中国科幻作家＿＿。', a:['刘慈欣'], why:'刘慈欣代表作有《三体》《带上她的眼睛》等。' },
+      { q:'“我”替她使用的装备是一副＿＿眼镜，通过它看地面世界。', a:['传感'], why:'传感眼镜把地面的画面、声音、气味、触感传给被困的领航员。' },
+      { q:'她是“＿＿六号”地航飞船的领航员。', a:['落日'], why:'飞船名称是“落日六号”，不要只写“落日”。' },
+      { q:'飞船出事故后永久沉入了＿＿，再也无法返回地面。', a:['地心','地核'], why:'被困地心是全文悲剧真相的核心。' },
+      { q:'她通过“眼睛”看到的草原，是她生命中最后的＿＿与美好记忆。', a:['希望'], why:'草原代表地面世界、自由与美好，也是她最后的精神寄托。' },
+      { q:'她对草原上的一花一草都极度兴奋、＿＿，反应远超普通人。', a:['留恋','不舍'], why:'越珍惜普通景物，越能看出她长期被困、渴望地面世界。' },
+      { q:'她长期被困在地心，内心＿＿，却仍对地面世界满怀热爱。', a:['孤独'], why:'孤独与坚强是她人物形象的两面。' },
+      { q:'小说整体情感基调：惋惜、同情、＿＿、悲壮。', a:['震撼'], why:'得知真相后，读者与“我”一起被震撼，为她惋惜、同情。' },
+      { q:'“吟”的正确读音是＿＿。', a:['yín'], why:'吟 yín，前鼻音，不要读成 nínɡ。' },
+      { q:'“停泊”的“泊”读音是＿＿。', a:['bó'], why:'停泊 bó；泊还有 pō 的读音（湖泊）。' },
+      { q:'“＿＿”指过分爱惜财物，舍不得用、舍不得给。', a:['吝啬'], why:'吝啬不是自私，重在“舍不得给/用”。' },
+      { q:'“吝啬”的意思不是＿＿。', a:['自私'], why:'自私是只顾自己、不顾他人；吝啬侧重舍不得花钱财物。' },
+      { q:'“＿＿”指在细节上过于苛刻。', a:['挑剔'], why:'挑剔：过分在小细节上挑毛病。' },
+      { q:'能量或粒子向周围发射、传播的过程叫＿＿。', a:['辐射'], why:'辐射可以是光、热、电磁波或粒子。' },
+      { q:'这篇小说告诉我们：要珍惜身边看似普通的＿＿。', a:['美好','生命与自然'], why:'被困者求而不得的，正是我们习以为常的风景。' }
     ]
   },
   {
@@ -817,8 +1138,10 @@ c. 350 C.E. The Kushite kingdom falls.`,
   }
 ];
 
-const SEED_VERSION = 2;
-let STORE = { notes: [], mistakes: [], seeded: false, seedVersion: 0, legacyMerged: false };
+const SEED_VERSION = 5;
+const DEFAULT_KP = ['四则运算','小数运算','分数运算','单位换算','应用题','几何图形','方程','概率统计','词汇','语法','阅读理解','历史年代','科学概念'];
+const DEFAULT_REASON = ['看错题目','审题不清','计算错误','小数点错位','公式记错','抄错数字','步骤遗漏','单位错误','概念混淆','粗心'];
+let STORE = { notes: [], mistakes: [], kpLib: [], reasonLib: [], typos: [], typoLibs: [], typoLibSel: '', typosSeeded: false, typoRoundMig: false, seeded: false, seedVersion: 0, legacyMerged: false };
 
 function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
 function ts(x){
@@ -837,6 +1160,57 @@ function esc(s){
     .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
     .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 }
+function asTags(v){
+  if(!v) return [];
+  if(Array.isArray(v)) return v.map(x => String(x).trim()).filter(Boolean);
+  return String(v).split(/[\/,;、+]+/).map(x => x.trim()).filter(Boolean);
+}
+function tagChips(v, cls, icon){
+  return asTags(v).map(x => '<span class="chip ' + cls + '">' + icon + ' ' + esc(x) + '</span>').join('');
+}
+function tagPickHTML(id, libKey, selected, placeholder){
+  const sel = asTags(selected);
+  const lib = Array.from(new Set((STORE[libKey] || []).concat(sel)));
+  return '<div class="tagpick" data-pick="' + id + '"><div class="tp-chips">' +
+    lib.map(v => '<button type="button" class="tp-chip' + (sel.indexOf(v) >= 0 ? ' on' : '') + '" data-v="' + esc(v) + '">' + esc(v) + '</button>').join('') +
+    '</div><input class="tp-new" placeholder="' + esc(placeholder) + '"></div>';
+}
+function pickedTags(root){
+  if(!root) return [];
+  const out = [];
+  root.querySelectorAll('.tp-chip.on').forEach(b => out.push(b.dataset.v));
+  const nw = root.querySelector('.tp-new');
+  if(nw && nw.value.trim()) asTags(nw.value).forEach(v => { if(out.indexOf(v) < 0) out.push(v); });
+  return out;
+}
+function bindTagPickers(scope){
+  (scope || document).querySelectorAll('.tagpick').forEach(box => {
+    const libKey = /reason/i.test(box.dataset.pick || '') ? 'reasonLib' : 'kpLib';
+    box.addEventListener('click', e => {
+      const b = e.target.closest('.tp-chip');
+      if(b) b.classList.toggle('on');
+    });
+    const nw = box.querySelector('.tp-new');
+    if(nw) nw.addEventListener('keydown', e => {
+      if(e.key !== 'Enter') return;
+      e.preventDefault();
+      const vals = asTags(nw.value); if(!vals.length) return;
+      const wrap = box.querySelector('.tp-chips');
+      vals.forEach(v => {
+        let chip = [...wrap.querySelectorAll('.tp-chip')].find(c => c.dataset.v === v);
+        if(!chip){
+          chip = document.createElement('button');
+          chip.type = 'button'; chip.className = 'tp-chip'; chip.dataset.v = v; chip.textContent = v;
+          wrap.appendChild(chip);
+        }
+        chip.classList.add('on');
+        if(STORE[libKey] && STORE[libKey].indexOf(v) < 0) STORE[libKey].push(v);
+      });
+      nw.value = '';
+    });
+  });
+}
+
 function save(){
   try{ localStorage.setItem(KEY, JSON.stringify(STORE)); }
   catch(e){ toast('Could not save: browser storage is full'); }
@@ -851,8 +1225,19 @@ function load(){
       STORE.seeded = !!p.seeded;
       STORE.seedVersion = Number(p.seedVersion) || (p.seeded ? 1 : 0);
       STORE.legacyMerged = !!p.legacyMerged;
+      if(Array.isArray(p.mistakes)) STORE.mistakes.forEach(m => { m.kp = asTags(m.kp); m.reason = asTags(m.reason); });
+      if(Array.isArray(p.typos)) STORE.typos = p.typos.map(t => Object.assign({ history: [], writes: 0, wrongs: 0, mastered: false, wrongRound: 0 }, t));
+      if(Array.isArray(p.typoLibs)) STORE.typoLibs = p.typoLibs;
+      if(typeof p.typoLibSel === 'string') STORE.typoLibSel = p.typoLibSel;
+      STORE.typosSeeded = !!p.typosSeeded;
+      STORE.typoRoundMig = !!p.typoRoundMig;
+      if(Array.isArray(p.kpLib)) STORE.kpLib = p.kpLib;
+      if(Array.isArray(p.reasonLib)) STORE.reasonLib = p.reasonLib;
     }
   }catch(e){ console.warn('Could not read saved data', e); }
+
+  if(!STORE.kpLib.length) STORE.kpLib = DEFAULT_KP.slice();
+  if(!STORE.reasonLib.length) STORE.reasonLib = DEFAULT_REASON.slice();
 
   /* Keep whatever was already in the mistake book from the earlier versions of this page. */
   if(!STORE.legacyMerged){
@@ -890,8 +1275,14 @@ function load(){
   /* Seed the starter notes once per version, so a note you delete never comes back. */
   if(!STORE.seeded || STORE.seedVersion < SEED_VERSION){
     DEFAULT_NOTES.forEach(d => {
-      if(!STORE.notes.some(n => n.id === d.id)){
+      const cur = STORE.notes.find(n => n.id === d.id);
+      if(!cur){
         STORE.notes.push(JSON.parse(JSON.stringify(d)));
+      }else if(d.id === 'seed-xingji' && (STORE.seedVersion || 0) < 4){
+        /* 之前版本的这条笔记把作者误写成星新一，升级时按新讲义整体替换 */
+        cur.title = d.title; cur.source = d.source; cur.date = d.date;
+        cur.tags = d.tags; cur.keyTerms = d.keyTerms; cur.content = d.content;
+        cur.cloze = JSON.parse(JSON.stringify(d.cloze));
       }
     });
     STORE.seeded = true;
@@ -919,7 +1310,7 @@ const modalBody = document.getElementById('modalBody');
 const modalOk = document.getElementById('modalOk');
 let modalSubmit = null;
 
-function openModal({ title, body, okText='Save', onSubmit=null, closeText='Close', cancelText='Cancel' }){
+function openModal({ title, body, okText='Save', onSubmit=null, onOpen=null, closeText='Close', cancelText='Cancel' }){
   modalTitle.textContent = title;
   modalBody.innerHTML = body;
   modalOk.textContent = okText;
@@ -927,6 +1318,7 @@ function openModal({ title, body, okText='Save', onSubmit=null, closeText='Close
   document.getElementById('modalCancel').textContent = onSubmit ? cancelText : closeText;
   modalSubmit = onSubmit;
   mask.classList.add('show');
+  if(onOpen) onOpen();
 }
 function closeModal(){
   mask.classList.remove('show');
@@ -947,7 +1339,7 @@ modalOk.onclick = () => {
 /* ==========================================================================
    Router
    ========================================================================== */
-const views = ['home'].concat(SUBJECT_KEYS, ['mistakes']);
+const views = ['home'].concat(SUBJECT_KEYS, ['mistakes', 'typos']);
 let currentView = 'home';
 
 function go(view, push=true){
@@ -958,6 +1350,7 @@ function go(view, push=true){
   if(push){ try{ history.replaceState(null,'','#'+view); }catch(e){} }
   if(view === 'home') renderHome();
   if(view === 'mistakes') renderMistakes();
+  if(view === 'typos') renderTypos();
   if(SUBJECTS[view]) renderSubject(view);
   window.scrollTo({ top:0, behavior:'smooth' });
 }
@@ -987,6 +1380,44 @@ window.addEventListener('hashchange', () => {
 /* ==========================================================================
    Home
    ========================================================================== */
+let HS = { kp: [], reason: [] };
+function renderHomeSearch(){
+  const kpBox = document.getElementById('hsKp');
+  const rsBox = document.getElementById('hsReason');
+  if(!kpBox || !rsBox) return;
+  const usedKp = Array.from(new Set(STORE.kpLib.concat([].concat(...STORE.mistakes.map(m => asTags(m.kp))))));
+  const usedRs = Array.from(new Set(STORE.reasonLib.concat([].concat(...STORE.mistakes.map(m => asTags(m.reason))))));
+  HS.kp = HS.kp.filter(v => usedKp.indexOf(v) >= 0);
+  HS.reason = HS.reason.filter(v => usedRs.indexOf(v) >= 0);
+  kpBox.innerHTML = usedKp.map(v => '<button type="button" class="tp-chip' + (HS.kp.indexOf(v) >= 0 ? ' on' : '') + '" data-kp="' + esc(v) + '">' + esc(v) + '</button>').join('') || '<span class="hs-empty" style="padding:2px;">还没有知识点</span>';
+  rsBox.innerHTML = usedRs.map(v => '<button type="button" class="tp-chip' + (HS.reason.indexOf(v) >= 0 ? ' on' : '') + '" data-rs="' + esc(v) + '">' + esc(v) + '</button>').join('') || '<span class="hs-empty" style="padding:2px;">还没有错误原因</span>';
+
+  const q = (document.getElementById('hsText').value || '').trim().toLowerCase();
+  const box = document.getElementById('hsResult');
+  const list = STORE.mistakes.filter(m => {
+    const kps = asTags(m.kp), rss = asTags(m.reason);
+    if(HS.kp.length && !HS.kp.some(v => kps.indexOf(v) >= 0)) return false;
+    if(HS.reason.length && !HS.reason.some(v => rss.indexOf(v) >= 0)) return false;
+    if(q && (m.question + ' ' + (m.answer || '') + ' ' + kps.join(' ') + ' ' + rss.join(' ') + ' ' + (m.source || '')).toLowerCase().indexOf(q) < 0) return false;
+    return true;
+  }).slice(0, 12);
+
+  if(!list.length){
+    box.innerHTML = '<div class="hs-empty">' + (STORE.mistakes.length ? '没有符合条件的错题。' : '错题本还是空的，先在 Mistakes 页录入错题。') + '</div>';
+    return;
+  }
+  box.innerHTML = list.map(m => {
+    const sm = subjectMeta(m.subject);
+    return '<div class="hs-item">' +
+      '<div class="hs-top"><span class="chip ' + sm.cls + '">' + sm.icon + ' ' + sm.label + '</span>' +
+        tagChips(m.kp, 'kp', '📘') + tagChips(m.reason, 'why', '⚠️') +
+        '<button class="btn sm ghost" data-sim="' + m.id + '" style="margin-left:auto;">🧪 3 similar</button></div>' +
+      '<div class="hs-q">' + esc(m.question) + '</div>' +
+      '<div class="hs-a">' + esc(m.answer) + '</div>' +
+    '</div>';
+  }).join('') + '<div class="hs-more">' + (list.length === 12 ? '…只显示最近 12 条' : '') + '</div>';
+}
+
 function renderHome(){
   const total = STORE.mistakes.length;
   const done = STORE.mistakes.filter(m => m.status === 'mastered').length;
@@ -995,6 +1426,7 @@ function renderHome(){
   document.getElementById('stMistake').textContent = total;
   document.getElementById('stReview').textContent = todo;
   document.getElementById('stMaster').textContent = total ? Math.round(done / total * 100) + '%' : '0%';
+  renderHomeSearch();
 
   const h = new Date().getHours();
   const greet = h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
@@ -1116,7 +1548,8 @@ SUBJECT_KEYS.forEach(k => {
 });
 
 function keyTermsOf(n){
-  const t = String(n.keyTerms || '').split(/[,，、\s]+/).map(x => x.trim()).filter(x => x.length >= 1);
+  const raw = String(n.keyTerms || '');
+  const t = (raw.indexOf('|') >= 0 ? raw.split('|') : raw.split(/[,，、\s]+/)).map(x => x.trim()).filter(x => x.length >= 1);
   if(t.length) return t;
   /* No list typed in: fall back to the answers of the practice questions. */
   const ans = [];
@@ -1136,7 +1569,9 @@ function highlightMemo(text, terms){
   const clean = terms.filter(t => t && String(t).trim());
   if(!clean.length) return esc(text);
   const re = new RegExp('(' + clean.slice().sort((a,b) => b.length - a.length).map(escRe).join('|') + ')', 'gi');
-  return String(text).split(re).map((seg, i) => (i % 2 ? '<mark class="hl">' + esc(seg) + '</mark>' : esc(seg))).join('');
+  return String(text).split(re).map((seg, i) => (i % 2
+    ? '<mark class="hl" data-term="' + esc(seg) + '" title="click to remove from memory points">' + esc(seg) + '</mark>'
+    : esc(seg))).join('');
 }
 
 function blankButtons(q, item){
@@ -1157,11 +1592,18 @@ function viewNote(n){
   const items = itemsForNote(n);
   const terms = keyTermsOf(n);
 
-  const readHtml =
-    (terms.length ? '<div class="memo-bar"><span class="memo-lab">' + (zh ? '需要记忆' : 'Memory points') + '</span>' +
-      terms.map(t => '<span class="memo-chip">' + esc(t) + '</span>').join('') + '</div>' : '') +
-    '<div class="note-read">' + highlightMemo(n.content, terms) + '</div>' +
-    '<div class="vn-tip">' + (zh ? '黄色高亮是你要记住的部分；想改高亮范围，点下面的“编辑”。' : 'The yellow parts are what you need to remember — tap Edit below to change them.') + '</div>';
+  const readHtml = () => {
+    const t = keyTermsOf(n);
+    return '<div class="memo-bar"><span class="memo-lab">' + (zh ? '需要记忆' : 'Memory points') + '</span>' +
+        (t.length ? t.map(x => '<span class="memo-chip">' + esc(x) + '</span>').join('') : '<span class="memo-none">' + (zh ? '还没有，填在下面' : 'none yet — add below') + '</span>') +
+      '</div>' +
+      '<div class="memo-edit">' +
+        '<input id="memoInput" value="' + esc(t.join(' | ')) + '" placeholder="' + (zh ? '用 | 分隔短语，如：科幻小说 | 星新一 | 宇宙币' : 'separate phrases with |, e.g. protein coat | gene therapy') + '">' +
+        '<button class="btn sm primary" id="memoSave">' + (zh ? '保存记忆点' : 'Save') + '</button>' +
+      '</div>' +
+      '<div class="note-read">' + highlightMemo(n.content, t) + '</div>' +
+      '<div class="vn-tip">' + (zh ? '黄色高亮＝要背的部分。直接点某个高亮词可以把它移出记忆点；也可以在上面的框里改完点保存。' : 'Yellow = to memorise. Click a highlighted word to remove it, or edit the box above and save.') + '</div>';
+  };
 
   const clozeHtml =
     (items.length
@@ -1187,13 +1629,47 @@ function viewNote(n){
         '<button class="vtab active" data-vtab="read">📖 ' + (zh ? '整篇阅读（高亮记忆点）' : 'Read with highlights') + '</button>' +
         '<button class="vtab" data-vtab="cloze">✏️ ' + (zh ? '填空模式（点空格看答案）' : 'Fill-in mode (tap to reveal)') + '</button>' +
       '</div>' +
-      '<div id="vnRead">' + readHtml + '</div>' +
+      '<div id="vnRead">' + readHtml() + '</div>' +
       '<div id="vnCloze" hidden>' + clozeHtml + '</div>' +
       '<div style="margin-top:16px;text-align:right;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;">' +
         '<button class="btn ghost" id="viewEdit">' + (zh ? '✏️ 编辑笔记/记忆点' : '✏️ Edit note & memory points') + '</button>' +
         '<button class="btn primary" id="viewPractice">✏️ ' + (zh ? '整篇练习并判分' : 'Practise with scoring') + '</button>' +
       '</div>'
   });
+
+  const wireRead = () => {
+    const panel = document.getElementById('vnRead');
+    if(!panel) return;
+    const saveBtn = document.getElementById('memoSave');
+    const input = document.getElementById('memoInput');
+    if(saveBtn && input) saveBtn.onclick = () => {
+      const typed = input.value.trim();
+      const parts = typed.indexOf('|') >= 0
+        ? typed.split('|')
+        : typed.split(/[,，、]+/);
+      n.keyTerms = parts.map(v => v.trim()).filter(Boolean).join(' | ');
+      save();
+      panel.innerHTML = readHtml();
+      wireRead();
+      const card = document.querySelector('[data-note-view="' + n.id + '"]');
+      if(card) renderSubject(n.subject);
+      toast(zh ? '记忆点已更新 ✓' : 'Memory points updated ✓');
+    };
+    panel.querySelectorAll('mark.hl').forEach(m => {
+      m.style.cursor = 'pointer';
+      m.onclick = () => {
+        const gone = m.dataset.term;
+        const rest = keyTermsOf(n).filter(x => x !== gone);
+        n.keyTerms = rest.join(' | ');
+        save();
+        panel.innerHTML = readHtml();
+        wireRead();
+        renderSubject(n.subject);
+        toast(zh ? '已移出记忆点：' + gone : 'Removed: ' + gone);
+      };
+    });
+  };
+  wireRead();
 
   document.querySelectorAll('#modalBody .vtab').forEach(tab => {
     tab.onclick = () => {
@@ -1283,7 +1759,7 @@ function openNoteForm(item, subjectKey){
     '<div class="field"><label>' + (zh ? '标签（用空格或逗号分隔）' : 'Tags (separate with spaces or commas)') + '</label><input id="nTags" placeholder="' + (zh ? '如：阅读理解 期末复习' : 'e.g. reading comprehension revision') + '" value="' + esc(n.tags) + '"></div>' +
     '<div class="field"><label>' + (zh ? '需要记忆 / 高亮的词（选填）' : 'Words to remember & highlight (optional)') + '</label>' +
       '<input id="nKeys" placeholder="' + (zh ? '如：科幻小说 星新一 宇宙币' : 'e.g. photosynthesis gravity') + '" value="' + esc(n.keyTerms) + '">' +
-      '<div class="help">' + (zh ? '阅读模式里会把这些词标黄；练习时也优先挖这些词。不填就自动选重点词。' : 'These words become the blanks. Leave it empty and the page picks key phrases from your text by itself.') + '</div>' +
+      '<div class="help">' + (zh ? '阅读模式里会把这些词标黄，点一下就能删掉；练习时也优先挖这些词。不填就自动选重点词。' : 'These words get highlighted in reading mode (click one to drop it) and are blanked first in practice. Leave empty to pick key phrases automatically.') + '</div>' +
     '</div>' +
     '<div class="field"><label>' + (zh ? '笔记内容（必填）' : 'Notes / content (required)') + '</label>' +
       '<textarea id="nContent" placeholder="' + (zh ? '把笔记、讲义或自己写的总结贴在这里…' : 'Paste your notes, worksheet or summary here…') + '">' + esc(n.content) + '</textarea>' +
@@ -1750,6 +2226,8 @@ function renderMistakes(){
         '<span class="chip">' + esc(m.createdAt || '') + '</span>' +
         (m.reviewCount ? '<span class="chip">Reviewed ' + m.reviewCount + ' time' + (m.reviewCount > 1 ? 's' : '') + '</span>' : '') +
       '</div>' +
+      ((asTags(m.kp).length || asTags(m.reason).length) ? '<div class="mtags">' +
+        tagChips(m.kp, 'kp', '📘') + tagChips(m.reason, 'why', '⚠️') + '</div>' : '') +
       (m.analysis ? '<div class="ana" id="ana-' + m.id + '">💡 ' + esc(m.analysis) + '</div>' : '') +
       '<div class="acts">' +
         (m.analysis ? '<button class="btn sm ghost" data-ana="' + m.id + '">Show explanation</button>' : '') +
@@ -1757,15 +2235,588 @@ function renderMistakes(){
           ? '<button class="btn sm green" data-master="' + m.id + '">✓ Mark as mastered</button>' +
             '<button class="btn sm ghost" data-again="' + m.id + '">↻ Practise again</button>'
           : '<button class="btn sm ghost" data-unmaster="' + m.id + '">Send back to review</button>') +
+        '<button class="btn sm ghost" data-sim="' + m.id + '">🧪 ' + ((SUBJECTS[m.subject] || {}).lang === 'zh' ? '同类题 3' : '3 similar') + '</button>' +
         '<button class="btn sm ghost" data-mis-del="' + m.id + '" style="color:#B04A2C;">Delete</button>' +
       '</div>' +
     '</div>';
   }).join('');
 }
 
+document.getElementById('mistakeList').addEventListener('click', e => {
+  const btn = e.target.closest('[data-sim]');
+  if(!btn) return;
+  const m = STORE.mistakes.find(x => x.id === btn.dataset.sim);
+  if(m) openSimilarDrill(m);
+});
+
+document.getElementById('hsText').addEventListener('input', renderHomeSearch);
+function hsToggle(e, key){
+  const b = e.target.closest('[data-kp],[data-rs]');
+  if(!b) return;
+  const v = b.dataset.kp || b.dataset.rs;
+  const arr = key === 'kp' ? HS.kp : HS.reason;
+  const i = arr.indexOf(v);
+  if(i >= 0) arr.splice(i, 1); else arr.push(v);
+  renderHomeSearch();
+}
+document.getElementById('hsKp').addEventListener('click', e => hsToggle(e, 'kp'));
+document.getElementById('hsReason').addEventListener('click', e => hsToggle(e, 'reason'));
+document.getElementById('hsClear').addEventListener('click', () => {
+  HS.kp = []; HS.reason = [];
+  document.getElementById('hsText').value = '';
+  renderHomeSearch();
+});
+document.getElementById('hsResult').addEventListener('click', e => {
+  const btn = e.target.closest('[data-sim]');
+  if(!btn) return;
+  const m = STORE.mistakes.find(x => x.id === btn.dataset.sim);
+  if(m) openSimilarDrill(m);
+});
+
 document.getElementById('misSubject').onchange = renderMistakes;
 document.getElementById('misStatus').onchange = renderMistakes;
 document.getElementById('misSearch').oninput = renderMistakes;
+/* Remember any new knowledge point / reason the user types, so it appears in later dropdowns. */
+function rememberTag(list, value){
+  const v = String(value || '').trim();
+  if(!v) return;
+  if(!STORE[list].includes(v)){ STORE[list].push(v); }
+}
+function tagOptions(list, placeholder){
+  return '<datalist id="' + list + '-list">' + STORE[list].map(v => '<option value="' + esc(v) + '"></option>').join('') + '</datalist>';
+}
+
+/* ---------- “3 similar questions” from one mistake ---------- */
+function g2(a, b){ // gcd for integers
+  a = Math.abs(a); b = Math.abs(b);
+  while(b){ const t = b; b = a % b; a = t; }
+  return a || 1;
+}
+function parseNum(t){
+  t = String(t).trim();
+  if(t.indexOf('/') >= 0){
+    const p = t.split('/');
+    const n = Number(p[0]), d = Number(p[1]);
+    if(!isFinite(n) || !isFinite(d) || d === 0) return null;
+    return { n, d };
+  }
+  const v = Number(t);
+  if(!isFinite(v)) return null;
+  const dec = (t.split('.')[1] || '').length;
+  const d = Math.pow(10, dec);
+  return { n: Math.round(v * d), d };
+}
+function fracAdd(x, y, sign){ return { n: x.n * y.d + sign * y.n * x.d, d: x.d * y.d }; }
+function fracMul(x, y){ return { n: x.n * y.n, d: x.d * y.d }; }
+function fracDiv(x, y){ return { n: x.n * y.d, d: x.d * y.n }; }
+function reduce(f){
+  if(!f || !f.d) return f;
+  const sign = (f.n < 0 ? -1 : 1) * (f.d < 0 ? -1 : 1);
+  let n = Math.abs(f.n), d = Math.abs(f.d);
+  const g = g2(n, d);
+  return { n: sign * n / g, d: d / g };
+}
+function fmtNum(f, dec){
+  f = reduce(f);
+  if(f.d === 1) return String(f.n);
+  const val = f.n / f.d;
+  const maxDec = dec == null ? 3 : dec;
+  if(Math.abs(val - Math.round(val * Math.pow(10, maxDec)) / Math.pow(10, maxDec)) < 1e-9){
+    return String(Number(val.toFixed(maxDec)));
+  }
+  return f.n + '/' + f.d;
+}
+function evalExpr(a, b, op){
+  switch(op){
+    case '+': return reduce(fracAdd(a, b, 1));
+    case '-': return reduce(fracAdd(a, b, -1));
+    case '×': case '*': case 'x': return reduce(fracMul(a, b));
+    case '÷': return reduce(fracDiv(a, b));
+  }
+  return null;
+}
+/* Build up to 3 variants of a mistake: arithmetic ones get new numbers, text ones get another blank. */
+function similarQuestions(m, want){
+  const out = [];
+  const q = String(m.question || '').replace(/\s+/g, ' ').trim();
+  const mm = q.replace(/\s+/g, '').match(/^([0-9.]+(?:\/[0-9.]+)?)\s*([+\-×÷*x])\s*([0-9.]+(?:\/[0-9.]+)?)\s*=?\s*[?？]?$/);
+  if(mm){
+    const a0 = parseNum(mm[1]), b0 = parseNum(mm[3]);
+    const op = mm[2];
+    if(!a0 || !b0) return [];
+    if((op === '÷' || op === '*') && b0.n === 0) return [];
+    /* Nudge one operand by a little; fractions keep their denominator so the sums stay readable. */
+    const pairs = [
+      [a0, { n: b0.n + 1, d: b0.d }],
+      [a0, { n: b0.n + 2, d: b0.d }],
+      [{ n: a0.n + 1, d: a0.d }, b0],
+      [{ n: a0.n + 2, d: a0.d }, b0],
+      [{ n: a0.n * 2, d: a0.d }, b0]
+    ];
+    const fracMode = mm[1].indexOf('/') >= 0 || mm[3].indexOf('/') >= 0;
+    const show = f => {
+      if(fracMode){
+        if(f.d === 1) return String(f.n);
+        if(f.n % f.d === 0) return String(f.n / f.d);
+        return f.n + '/' + f.d;   // keep the denominator, so 7/8 + 2/8 stays readable
+      }
+      return fmtNum(f, 2);
+    };
+    const showRes = f => {
+      const r = reduce(f);
+      if(fracMode) return r.d === 1 ? String(r.n) : r.n + '/' + r.d;
+      return fmtNum(r, 3);
+    };
+    const seen = new Set();
+    for(const [a, b] of pairs){
+      const res = evalExpr(a, b, op);
+      if(!res || !res.d) continue;
+      const text = show(a) + ' ' + op + ' ' + show(b) + ' = ?';
+      if(seen.has(text)) continue;
+      seen.add(text);
+      out.push({ q: text, a: showRes(res) });
+      if(out.length >= (want || 3)) break;
+    }
+    return out;
+  }
+  /* Text question: blank a different word each time. */
+  const ansNorm = norm(m.answer);
+  let base = q;
+  if(base.indexOf('＿＿') >= 0 && m.answer) base = base.replace(/＿＿/, String(m.answer));
+  const cands = [];
+  const seen = new Set();
+  const push = w => {
+    if(!w || w.length < 2 || seen.has(w)) return;
+    if(norm(w) === ansNorm) return;
+    if(STOP_CN.includes(w) || STOP_EN.includes(w.toLowerCase())) return;
+    seen.add(w); cands.push(w);
+  };
+  (base.match(/[A-Za-z][A-Za-z'\-]{3,}/g) || []).forEach(push);
+  (String(m.answer || '').match(/[A-Za-z][A-Za-z'\-]{3,}/g) || []).forEach(w => {
+    const re = new RegExp('\\b' + w + '\\b', 'i');
+    (base.match(re) || []).forEach(push);
+  });
+  if(!cands.length) return [];
+  cands.slice(0, want || 3).forEach(w => {
+    const re = new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+    out.push({ q: base.replace(re, '＿＿'), a: w });
+  });
+  return out;
+}
+
+function openSimilarDrill(m){
+  const items = similarQuestions(m, 3);
+  if(!items.length){
+    openModal({
+      title: 'Similar questions',
+      okText: 'OK',
+      body: '<p style="font-size:14px;line-height:1.9;">这道题暂时没法自动变式：目前能自动出同类题的是“两个数的算式”（加、减、乘、除和小数、分数），以及含英文单词的句子。<br><br>其他题型可以点「📋 Batch paste」一次多录几道同类题，或用笔记填空反复练。</p>'
+    });
+    return;
+  }
+  const zh = m.subject === 'chinese';
+  const body =
+    '<div class="cq-hint">' + (zh ? '下面是根据这道错题生成的同类题，写答案后点“检查”。' : 'These are fresh variants of the mistake. Type an answer and tap Check.') + '</div>' +
+    '<div>' + items.map((it, i) =>
+      '<div class="cq sim" id="sim-' + i + '">' +
+        '<div class="cq-head"><span class="idx">' + (i+1) + '</span><span>' + (zh ? '同类题' : 'Variant ' + (i+1)) + '</span></div>' +
+        '<div class="cq-text">' + esc(it.q) + '</div>' +
+        '<div class="rv-type" style="justify-content:flex-start;margin-top:8px;">' +
+          '<input id="sim-in-' + i + '" placeholder="' + (zh ? '你的答案' : 'Your answer') + '" autocomplete="off">' +
+          '<button class="btn primary" id="sim-ck-' + i + '">Check</button>' +
+        '</div>' +
+        '<div class="cq-fb" id="sim-fb-' + i + '"></div>' +
+      '</div>').join('') + '</div>';
+  openModal({ title: '🧪 Similar questions · ' + (m.source || ''), body, okText: 'Done', closeText: 'Done' });
+  items.forEach((it, i) => {
+    document.getElementById('sim-ck-' + i).onclick = () => {
+      const inp = document.getElementById('sim-in-' + i);
+      const box = document.getElementById('sim-' + i);
+      const fb = document.getElementById('sim-fb-' + i);
+      const val = inp.value.trim();
+      if(!val) return;
+      const ok = sameAnswer(val, it.a);
+      box.classList.remove('right','wrong');
+      box.classList.add(ok ? 'right' : 'wrong');
+      fb.innerHTML = ok ? '<b>✓ ' + (zh ? '正确' : 'Correct') + '</b>' : (zh ? '答案：' : 'Answer: ') + '<b>' + esc(it.a) + '</b>';
+      fb.classList.add('show');
+      inp.disabled = true;
+      document.getElementById('sim-ck-' + i).disabled = true;
+      if(!ok){
+        STORE.mistakes.unshift({
+          id: uid(), subject: m.subject,
+          source: 'Similar to: ' + String(m.question).slice(0, 40),
+          question: it.q, myAnswer: val, answer: it.a,
+          analysis: '', tags: 'similar',
+          status: 'new', reviewCount: 0, createdAt: todayStr(), lastReview: ''
+        });
+        save(); renderMistakes(); renderHome();
+        fb.innerHTML += '<div style="margin-top:4px;">' + (zh ? '已加入错题本 📕' : 'Added to the mistake book 📕') + '</div>';
+      }
+    };
+    document.getElementById('sim-in-' + i).addEventListener('keydown', e => {
+      if(e.key === 'Enter') document.getElementById('sim-ck-' + i).click();
+    });
+  });
+}
+
+/* Two answers count as the same if the text matches (punctuation/case ignored) or the numbers are equal. */
+function sameAnswer(given, expected){
+  const a = norm(given), b = norm(expected);
+  if(a && a === b) return true;
+  const na = parseFloat(String(given).replace(/[^0-9.\-]/g, ''));
+  const nb = parseFloat(String(expected).replace(/[^0-9.\-]/g, ''));
+  return isFinite(na) && isFinite(nb) && na === nb;
+}
+
+/* Paste a whole homework page at once: one mistake per line. */
+function openBatchMistake(){
+  const subOpts = SUBJECT_KEYS.concat(['other']).map(k => {
+    const s = k === 'other' ? { label:'Other', cn:'其他' } : SUBJECTS[k];
+    return '<option value="' + k + '"' + (k === 'math' ? ' selected' : '') + '>' + s.label + ' · ' + s.cn + '</option>';
+  }).join('');
+  openModal({
+    title: 'Batch paste mistakes',
+    okText: 'Add all',
+    cancelText: 'Cancel',
+    body:
+      '<div class="field"><label>Subject (can be changed per line with a #tag, e.g. #english)</label><select id="btSubject">' + subOpts + '</select></div>' +
+      '<div class="field-row">' +
+        '<div class="field"><label>Knowledge point (applies to all lines unless given per line)</label>' +
+          '<input id="btKp" list="kp-lib-list" placeholder="e.g. 小数运算 / 单位换算">' + tagOptions('kpLib') + '</div>' +
+        '<div class="field"><label>Why it went wrong</label>' +
+          '<input id="btReason" list="reason-lib-list" placeholder="e.g. 小数点错位 / 粗心">' + tagOptions('reasonLib') + '</div>' +
+      '</div>' +
+      '<div class="field"><label>One mistake per line — fields split by |</label>' +
+        '<textarea id="btText" style="min-height:160px;" placeholder="3.5 × 0.4 = ? | 1.4 | 1.40 | 小数点位置点错 | 作业 11/22\n水的沸点是＿＿℃ | 90 | 100 | 标准大气压下\n#english their / there | there | their"></textarea>' +
+        '<div class="help">Line format: question | my answer | correct answer | why (optional) | source (optional) | knowledge point (optional) | wrong-reason (optional). Only 2 fields? question | correct answer. Start a line with #math / #english / #chinese / #history / #science to set the subject for that line.</div>' +
+      '</div>' +
+      '<div class="field"><label>Preview</label><div id="btPreview" class="bt-preview">—</div></div>',
+    onSubmit: () => {
+      const added = commitLines(document.getElementById('btText').value,
+        document.getElementById('btSubject').value,
+        document.getElementById('btKp').value,
+        document.getElementById('btReason').value,
+        'Pasted ' + todayStr());
+      if(!added){ toast('Nothing to add — check the line format'); return false; }
+      toast('Added ' + added + ' mistakes ✓');
+      return true;
+    }
+  });
+  const ta = document.getElementById('btText');
+  const prev = document.getElementById('btPreview');
+  const update = () => {
+    const n = ta.value.split(/\n+/).map(x => x.trim()).filter(Boolean).length;
+    prev.textContent = n ? n + ' line' + (n > 1 ? 's' : '') + ' ready' : '—';
+  };
+  ta.addEventListener('input', update);
+  update();
+}
+
+/* Shared: turn "question | mine | answer | why | source | kp | reason" lines into mistakes. */
+function commitLines(raw, base, kpRaw, reasonRaw, defaultSource){
+      const lines = String(raw || '').split(/\n+/).map(x => x.trim()).filter(Boolean);
+      const kpDefault = asTags(kpRaw);
+      const reasonDefault = asTags(reasonRaw);
+      kpDefault.forEach(v => rememberTag('kpLib', v)); reasonDefault.forEach(v => rememberTag('reasonLib', v));
+      const added = [];
+      lines.forEach(line => {
+        let subject = base;
+        const tag = line.match(/^#(chinese|math|english|history|science|other)\b/i);
+        if(tag){ subject = tag[1].toLowerCase(); line = line.replace(tag[0], '').trim(); }
+        const f = line.split(/(?:\||｜|\t)+/).map(x => x.trim());
+        if(f.length < 2 || !f[0]) return;
+        const q = f[0];
+        const mine = f.length >= 3 ? f[1] : '';
+        const ans = f.length >= 3 ? f[2] : f[1];
+        if(!ans) return;
+        added.push({
+          id: uid(), subject,
+          kp: f[5] ? asTags(f[5]) : kpDefault.slice(),
+          reason: f[6] ? asTags(f[6]) : reasonDefault.slice(),
+          source: (f[4] || defaultSource || 'Pasted ' + todayStr()),
+          question: q,
+          myAnswer: mine || '(not filled)',
+          answer: ans,
+          analysis: f[3] || '',
+          tags: 'manual',
+          status: 'new', reviewCount: 0, createdAt: todayStr(), lastReview: ''
+        });
+      });
+      STORE.mistakes = added.concat(STORE.mistakes);
+      save(); renderMistakes(); renderHome();
+      return added.length;
+}
+document.getElementById('btnBatchMistake').onclick = openBatchMistake;
+
+/* ==========================================================================
+   Import mistakes from a Word (.docx) / PDF / text file
+   ========================================================================== */
+async function unzipEntry(buf, targetName){
+  const dv = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
+  let eocd = -1;
+  for(let i = buf.length - 22; i >= Math.max(0, buf.length - 65558); i--){
+    if(dv.getUint32(i, true) === 0x06054b50){ eocd = i; break; }
+  }
+  if(eocd < 0) throw new Error('This file is not a valid .docx (zip) file');
+  const count = dv.getUint16(eocd + 10, true);
+  let off = dv.getUint32(eocd + 16, true);
+  for(let i = 0; i < count; i++){
+    if(dv.getUint32(off, true) !== 0x02014b50) break;
+    const method = dv.getUint16(off + 10, true);
+    const csize = dv.getUint32(off + 20, true);
+    const nlen = dv.getUint16(off + 28, true);
+    const elen = dv.getUint16(off + 30, true);
+    const clen = dv.getUint16(off + 32, true);
+    const lho = dv.getUint32(off + 42, true);
+    const name = new TextDecoder().decode(buf.subarray(off + 46, off + 46 + nlen));
+    if(name === targetName){
+      const lnlen = dv.getUint16(lho + 26, true);
+      const lelen = dv.getUint16(lho + 28, true);
+      const start = lho + 30 + lnlen + lelen;
+      const data = buf.subarray(start, start + csize);
+      if(method === 0) return new TextDecoder('utf-8').decode(data);
+      if(typeof DecompressionStream === 'undefined') throw new Error('This browser cannot unzip .docx — please paste the text instead');
+      const stream = new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+      return new TextDecoder('utf-8').decode(new Uint8Array(await new Response(stream).arrayBuffer()));
+    }
+    off += 46 + nlen + elen + clen;
+  }
+  throw new Error('word/document.xml not found in this .docx');
+}
+
+async function readDocx(file){
+  const xml = await unzipEntry(new Uint8Array(await file.arrayBuffer()), 'word/document.xml');
+  return xml
+    .replace(/<w:tab\/>/g, '\t')
+    .replace(/<w:br\/>/g, '\n')
+    .replace(/<\/w:p>/g, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&')
+    .replace(/\n{3,}/g, '\n\n');
+}
+
+let PDFJS_READY = null;
+function loadPdfJs(){
+  if(window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+  if(PDFJS_READY) return PDFJS_READY;
+  const urls = [
+    'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js',
+    'https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js',
+    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js'
+  ];
+  PDFJS_READY = new Promise((resolve, reject) => {
+    let i = 0;
+    const next = () => {
+      if(i >= urls.length) return reject(new Error('Could not load the PDF reader — check your network, or convert the PDF to Word/text first'));
+      const sc = document.createElement('script');
+      sc.src = urls[i++];
+      sc.onload = () => {
+        if(!window.pdfjsLib) return reject(new Error('PDF reader failed to start'));
+        const workerUrl = sc.src.replace('pdf.min.js', 'pdf.worker.min.js');
+        (async () => {
+          try{
+            const txt = await (await fetch(workerUrl)).text();
+            window.pdfjsLib.GlobalWorkerOptions.workerSrc = URL.createObjectURL(new Blob([txt], { type:'application/javascript' }));
+          }catch(e){ window.pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl; }
+          resolve(window.pdfjsLib);
+        })();
+      };
+      sc.onerror = next;
+      document.head.appendChild(sc);
+    };
+    next();
+  });
+  return PDFJS_READY;
+}
+
+async function readPdf(file){
+  const lib = await loadPdfJs();
+  const doc = await lib.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise;
+  let out = '';
+  for(let p = 1; p <= doc.numPages; p++){
+    const page = await doc.getPage(p);
+    const tc = await page.getTextContent();
+    let line = '';
+    tc.items.forEach(it => {
+      line += it.str;
+      if(it.hasEOL){ out += line + '\n'; line = ''; }
+      else if(!/\s$/.test(it.str) && !/^\s/.test(it.str)) line += ' ';
+    });
+    out += line + '\n\n';
+  }
+  return out;
+}
+
+/* Turn raw document text into question records: strips numbering, picks up 答案/解析 lines. */
+function tidyQuestions(text){
+  const lines = String(text || '').split(/\r?\n/)
+    .map(l => l.replace(/\u3000/g, ' ').replace(/\t/g, ' ').trim())
+    .filter(l => l && !/^\d{1,4}$/.test(l) && !/^第\s*\d+\s*页/.test(l) && !/^page\s*\d+/i.test(l));
+  const items = [];
+  let cur = null;
+  lines.forEach(raw => {
+    let m;
+    if((m = raw.match(/^(?:我的答案|我的回答|作答|学生答案|Answer given|My answer)\s*[:：]?\s*(.*)$/i)) && cur){ cur.mine = m[1].trim(); return; }
+    if((m = raw.match(/^(?:正确答案|参考答案|答案|答|Answer|Key)\s*[:：]?\s*(.*)$/i)) && cur){ cur.ans = m[1].trim(); return; }
+    if((m = raw.match(/^(?:解析|分析|讲解|Explanation|Solution)\s*[:：]?\s*(.*)$/i)) && cur){ cur.why = m[1].trim(); return; }
+    let l = raw.replace(/^\s*(?:\(?\d{1,3}[.)、,)]|[一二三四五六七八九十]{1,3}[、.)]|\([a-zA-Z]\))\s*/, '').trim();
+    l = l.replace(/^[（(]\s*\d+\s*[)）]\s*/, '');
+    if(!l) return;
+    const looksLikeAnswerOnly = cur && !cur.ans && /^[A-Da-d]$/.test(l);
+    if(looksLikeAnswerOnly){ cur.ans = l; return; }
+    const continuation = cur && (!cur.ans) && l.length < 45 && !/[?？=＝]/.test(l) && !/^\d+\s*[.、]/.test(l);
+    if(continuation){ cur.q += (cur.q.length > 20 ? ' ' : ' ') + l; return; }
+    cur = { q: l, mine: '', ans: '', why: '' };
+    items.push(cur);
+  });
+  const TITLE = /(错题本|错题|练习册|练习|试卷|试题|测验|作业本|作业|worksheet|worksheet|test paper|exercise|homework|mistakes?|name\s*[:：]|日期|date\s*[:：])/i;
+  return items.filter(x => {
+    if(!x.q || x.q.length < 2) return false;
+    if(!x.ans && x.q.length < 30 && !/[?？=＝_]/.test(x.q) && (TITLE.test(x.q) || /^\d{1,2}\s*月\s*\d{1,2}\s*日|^\d{4}[-\/]\d{1,2}/.test(x.q))) return false;
+    return true;
+  });
+}
+
+function rowsFromItems(items, fileName){
+  return items.map(it => {
+    const clean = v => String(v || '').replace(/\|/g, '｜').replace(/\s*\n\s*/g, ' ').trim();
+    return [clean(it.q), clean(it.mine), clean(it.ans), clean(it.why), 'Imported: ' + fileName].join(' | ');
+  }).join('\n');
+}
+
+function openImportFile(){
+  const subOpts = SUBJECT_KEYS.concat(['other']).map(k => {
+    const s = k === 'other' ? { label:'Other', cn:'其他' } : SUBJECTS[k];
+    return '<option value="' + k + '"' + (k === 'math' ? ' selected' : '') + '>' + s.label + ' · ' + s.cn + '</option>';
+  }).join('');
+  openModal({
+    title: 'Import mistakes from a file',
+    okText: 'Add all',
+    cancelText: 'Cancel',
+    body:
+      '<div class="field"><label>Choose a Word / PDF / text file</label>' +
+        '<input type="file" id="impFile" accept=".docx,.pdf,.txt,.md,.csv,.rtf" multiple>' +
+        '<div class="help">支持 .docx（Word）、.pdf、.txt / .md。.doc（旧版 Word）请先另存为 .docx 或粘贴文本。PDF 需要联网加载一次解析库。</div>' +
+        '<div id="impStatus" class="help" style="margin-top:6px;"></div>' +
+      '</div>' +
+      '<div class="field-row">' +
+        '<div class="field"><label>Subject</label><select id="impSubject">' + subOpts + '</select></div>' +
+        '<div class="field"><label>Source (optional)</label><input id="impSource" placeholder="e.g. 数学错题本 11/22"></div>' +
+      '</div>' +
+      '<div class="field-row">' +
+        '<div class="field"><label>Knowledge point（可多个，用 / 分隔）</label>' + tagOptions('kpLib') + '<input id="impKp" list="kp-lib-list" placeholder="e.g. 小数运算 / 单位换算"></div>' +
+        '<div class="field"><label>Why it went wrong（可多个）</label>' + tagOptions('reasonLib') + '<input id="impReason" list="reason-lib-list" placeholder="e.g. 小数点错位 / 粗心"></div>' +
+      '</div>' +
+      '<div class="field"><label>整理结果（可直接修改，一行一题）</label>' +
+        '<textarea id="impLines" style="min-height:170px;" placeholder="选文件后这里会自动整理成：题目 | 我的答案 | 正确答案 | 讲解 | 来源"></textarea>' +
+        '<div class="help">格式：题目 | 我的答案 | 正确答案 | 讲解 | 来源 | 知识点 | 错误原因。没有答案的行会标出提示，补上“正确答案”那一栏再导入。</div>' +
+      '</div>',
+    onSubmit: () => {
+      const kp = document.getElementById('impKp').value, rs = document.getElementById('impReason').value;
+      const src = document.getElementById('impSource').value.trim() || 'Imported file';
+      const added = commitLines(document.getElementById('impLines').value, document.getElementById('impSubject').value, kp, rs, src);
+      if(!added){ toast('Nothing to add — every line needs a correct answer'); return false; }
+      toast('Imported ' + added + ' mistakes ✓');
+      return true;
+    }
+  });
+  const fileIn = document.getElementById('impFile');
+  const ta = document.getElementById('impLines');
+  const status = document.getElementById('impStatus');
+  fileIn.addEventListener('change', async () => {
+    const files = [...(fileIn.files || [])];
+    if(!files.length) return;
+    ta.value = '';
+    status.textContent = 'Reading…';
+    let text = '';
+    const skipped = [];
+    for(const f of files){
+      const n = f.name.toLowerCase();
+      try{
+        if(n.endsWith('.docx')) text += await readDocx(f) + '\n';
+        else if(n.endsWith('.pdf')){ status.textContent = '正在加载 PDF 解析库（首次约 5–10 秒）…'; text += await Promise.race([
+          readPdf(f),
+          new Promise((_, rej) => setTimeout(() => rej(new Error('PDF 读取超时——请检查网络后重试，或把 PDF 另存为 Word/txt 再上传')), 45000))
+        ]) + '\n'; }
+        else if(/\.(txt|md|csv|rtf)$/.test(n)) text += await f.text() + '\n';
+        else skipped.push(f.name);
+      }catch(e){
+        status.textContent = '⚠️ ' + f.name + ': ' + e.message;
+        return;
+      }
+    }
+    const items = tidyQuestions(text);
+    if(!items.length){ status.textContent = '⚠️ 没有读到文字。扫描版 PDF / 图片型 Word 读不出文字，请先转成文字稿再粘贴。'; return; }
+    const fileName = files.map(f => f.name).join(', ');
+    ta.value = rowsFromItems(items, files[0].name);
+    const empty = items.filter(it => !it.ans).length;
+    status.innerHTML = '✅ 找到 <b>' + items.length + '</b> 题' + (empty ? '，其中 <b>' + empty + '</b> 题没读到答案（请在“正确答案”栏补上，或删掉该行）' : '，答案都已识别') + (skipped.length ? '；跳过不支持的：' + skipped.join(', ') : '');
+    if(document.getElementById('impSource').value.trim() === '') document.getElementById('impSource').value = 'Imported: ' + files[0].name;
+  });
+}
+document.getElementById('btnImportFile').onclick = openImportFile;
+
+/* Add a mistake by hand — e.g. one noticed on paper homework. */
+function openMistakeForm(){
+  const subOpts = SUBJECT_KEYS.concat(['other']).map(k => {
+    const s = k === 'other' ? { label:'Other', cn:'其他' } : SUBJECTS[k];
+    return '<option value="' + k + '">' + s.label + ' · ' + s.cn + '</option>';
+  }).join('');
+  openModal({
+    title: 'Add a mistake',
+    okText: 'Save mistake',
+    cancelText: 'Cancel',
+    body:
+      '<div class="field"><label>Subject</label><select id="mkSubject">' + subOpts + '</select></div>' +
+      '<div class="field"><label>Question / what you got wrong (required)</label>' +
+        '<textarea id="mkQuestion" style="min-height:90px;" placeholder="e.g. 3.5 × 0.4 = ?  或  抄错题目中的数字"></textarea></div>' +
+      '<div class="field-row">' +
+        '<div class="field"><label>My wrong answer</label><input id="mkMine" placeholder="e.g. 1.4"></div>' +
+        '<div class="field"><label>Correct answer (required)</label><input id="mkAnswer" placeholder="e.g. 1.4 → 14 is wrong, answer is 1.40"></div>' +
+      '</div>' +
+      '<div class="field"><label>Why it went wrong / how to fix it</label>' +
+        '<input id="mkWhy" placeholder="e.g. 小数点位置点错了一位"></div>' +
+      '<div class="field-row">' +
+        '<div class="field"><label>Knowledge point 知识点（可多选，点一下选中/取消）</label>' +
+          tagPickHTML('mkKp', 'kpLib', '', '新建知识点，回车添加') + '</div>' +
+        '<div class="field"><label>Why it went wrong 错误原因（可多选）</label>' +
+          tagPickHTML('mkReason', 'reasonLib', '', '新建原因，回车添加') + '</div>' +
+      '</div>' +
+      '<div class="field"><label>Where it came from</label>' +
+        '<input id="mkSource" placeholder="e.g. maths homework 11/22, test paper 3"></div>',
+    onOpen: () => bindTagPickers(modalBody),
+    onSubmit: () => {
+      const q = document.getElementById('mkQuestion').value.trim();
+      const a = document.getElementById('mkAnswer').value.trim();
+      if(!q || !a){ toast('Please fill in the question and the correct answer'); return false; }
+      const kpPick = pickedTags(document.querySelector('[data-pick="mkKp"]'));
+      const rsPick = pickedTags(document.querySelector('[data-pick="mkReason"]'));
+      kpPick.forEach(v => rememberTag('kpLib', v));
+      rsPick.forEach(v => rememberTag('reasonLib', v));
+      STORE.mistakes.unshift({
+        id: uid(),
+        subject: document.getElementById('mkSubject').value,
+        kp: kpPick,
+        reason: rsPick,
+        source: document.getElementById('mkSource').value.trim() || 'Added by hand',
+        question: q,
+        myAnswer: document.getElementById('mkMine').value.trim() || '(not filled)',
+        answer: a,
+        analysis: document.getElementById('mkWhy').value.trim(),
+        tags: 'manual',
+        status: 'new',
+        reviewCount: 0,
+        createdAt: todayStr(),
+        lastReview: ''
+      });
+      save(); renderMistakes(); renderHome();
+      toast('Mistake added ✓');
+      return true;
+    }
+  });
+}
+document.getElementById('btnAddMistake').onclick = openMistakeForm;
 document.getElementById('btnReviewMode').onclick = () => startReview();
 
 document.getElementById('mistakeList').addEventListener('click', e => {
@@ -1806,12 +2857,20 @@ document.getElementById('mistakeList').addEventListener('click', e => {
 
 /* Review mode */
 function startReview(){
-  const queue = STORE.mistakes.filter(m => (m.status || 'new') !== 'mastered');
+  /* Review exactly what the filters above show, so “Math only” really means math only. */
+  const fSub = (document.getElementById('misSubject') || {}).value || 'all';
+  const fSta = (document.getElementById('misStatus') || {}).value || 'all';
+  const queue = shuffle(STORE.mistakes.filter(m => {
+    if(fSub !== 'all' && m.subject !== fSub) return false;
+    if(fSta !== 'all' && (m.status || 'new') !== fSta) return false;
+    return (m.status || 'new') !== 'mastered';
+  }));
   if(queue.length === 0){
-    toast(STORE.mistakes.length ? 'All mistakes are mastered — well done 🎉' : 'The mistake book is still empty');
+    toast(STORE.mistakes.length ? 'Nothing to review with these filters — try “All subjects”' : 'The mistake book is still empty');
     return;
   }
   let i = 0, mastered = 0, again = 0;
+  let judged = false;
 
   function step(){
     if(i >= queue.length){
@@ -1833,7 +2892,10 @@ function startReview(){
     const body =
       '<div style="font-size:12.5px;color:#A69E93;margin-bottom:10px;">' + (i+1) + ' of ' + queue.length + ' · ' + sm.icon + ' ' + sm.label + ' · ' + esc(m.source || '') + '</div>' +
       '<div style="font-size:19px;line-height:1.9;background:#FBF8F3;border-radius:14px;padding:22px;white-space:pre-wrap;text-align:center;">' + esc(m.question) + '</div>' +
-      '<div style="text-align:center;margin-top:14px;"><button class="btn ghost" id="rvShow">👀 Show answer and explanation</button></div>' +
+      (String(m.answer).length <= 40
+        ? '<div class="rv-type"><input id="rvInput" placeholder="Type your answer…" autocomplete="off"><button class="btn primary" id="rvCheck">Check</button></div>'
+        : '') +
+      '<div style="text-align:center;margin-top:10px;"><button class="btn ghost" id="rvShow">👀 Show answer and explanation</button></div>' +
       '<div style="margin-top:14px;padding:16px;border-radius:12px;background:var(--ok-soft);font-size:14px;display:none;white-space:pre-wrap;" id="rvAns">' +
         '<div style="margin-bottom:6px;"><span style="color:#B04A2C;">My answer: </span>' + esc(m.myAnswer || 'blank') + '</div>' +
         '<div style="margin-bottom:10px;"><span style="color:#1F7A4F;font-weight:600;">Correct answer: </span>' + esc(m.answer) + '</div>' +
@@ -1851,25 +2913,704 @@ function startReview(){
       document.getElementById('rvAns').style.display = 'block';
       document.getElementById('rvShow').style.display = 'none';
     };
+    const rvCheck = document.getElementById('rvCheck');
+    if(rvCheck){
+      const doCheck = () => {
+        const inp = document.getElementById('rvInput');
+        const val = inp.value.trim();
+        if(!val){ toast('Type something first — or tap “Show answer”'); return; }
+        judged = true;
+        const ok = sameAnswer(val, m.answer);
+        m.status = ok ? 'mastered' : 'review';
+        m.reviewCount = (m.reviewCount || 0) + 1;
+        m.lastReview = todayStr();
+        if(ok) mastered++; else again++;
+        save();
+        document.getElementById('rvAns').style.display = 'block';
+        document.getElementById('rvShow').style.display = 'none';
+        const fb = document.createElement('div');
+        fb.className = 'rv-fb ' + (ok ? 'ok' : 'no');
+        fb.textContent = ok ? '✓ Correct — marked as mastered' : '✗ Not quite — read the answer, then try it again tomorrow';
+        document.getElementById('rvAns').prepend(fb);
+        inp.disabled = true;
+        rvCheck.disabled = true;
+        rvCheck.textContent = 'Checked';
+      };
+      rvCheck.onclick = doCheck;
+      document.getElementById('rvInput').addEventListener('keydown', e => { if(e.key === 'Enter') doCheck(); });
+      document.getElementById('rvInput').focus();
+    }
     document.getElementById('rvMaster').onclick = () => {
-      m.status = 'mastered'; m.reviewCount = (m.reviewCount||0)+1; m.lastReview = todayStr();
-      mastered++; save(); i++; step();
+      if(!judged){ m.status = 'mastered'; m.reviewCount = (m.reviewCount||0)+1; m.lastReview = todayStr(); mastered++; save(); }
+      i++; step();
     };
     document.getElementById('rvAgain').onclick = () => {
-      m.status = 'review'; m.reviewCount = (m.reviewCount||0)+1; m.lastReview = todayStr();
-      again++; save(); i++; step();
+      if(!judged){ m.status = 'review'; m.reviewCount = (m.reviewCount||0)+1; m.lastReview = todayStr(); again++; save(); }
+      i++; step();
     };
   }
   step();
 }
+
+
+/* ==========================================================================
+   错别字字库 — dictation of characters/words, with pinyin prompts
+   ========================================================================== */
+const DEFAULT_TYPOS = [
+  { word:'已经', pinyin:'yǐ jīng' },
+  { word:'应该', pinyin:'yīng gāi' },
+  { word:'因为', pinyin:'yīn wèi' },
+  { word:'检查', pinyin:'jiǎn chá' },
+  { word:'接受', pinyin:'jiē shòu' },
+  { word:'困难', pinyin:'kùn nán' },
+  { word:'辛苦', pinyin:'xīn kǔ' },
+  { word:'温暖', pinyin:'wēn nuǎn' },
+  { word:'庆祝', pinyin:'qìng zhù' },
+  { word:'耐心', pinyin:'nài xīn' }
+];
+
+let TYPO_SEL = new Set();
+
+function ensureTypoLabs(){
+  if(!Array.isArray(STORE.typoLibs) || !STORE.typoLibs.length){
+    STORE.typoLibs = [{ id:'lib-default', name:'默认词库', createdAt: todayStr() }];
+  }
+  if(STORE.typoLibSel !== 'all' && !STORE.typoLibs.some(l => l.id === STORE.typoLibSel)) STORE.typoLibSel = STORE.typoLibs[0].id;
+  const ids = STORE.typoLibs.map(l => l.id);
+  STORE.typos.forEach(t => { if(!t.lib || ids.indexOf(t.lib) < 0) t.lib = STORE.typoLibs[0].id; });
+}
+
+function currentLib(){
+  ensureTypoLabs();
+  if(STORE.typoLibSel === 'all') return { id:'all', name:'总字库', virtual:true };
+  return STORE.typoLibs.find(l => l.id === STORE.typoLibSel) || STORE.typoLibs[0];
+}
+function addLibId(){
+  return currentLib().id === 'all' ? STORE.typoLibs[0].id : currentLib().id;
+}
+
+function ensureTypos(){
+  if(!Array.isArray(STORE.typos)) STORE.typos = [];
+  STORE.typos.forEach(t => {
+    if(!Array.isArray(t.history)) t.history = [];
+    if(typeof t.writes !== 'number') t.writes = 0;
+    if(typeof t.wrongs !== 'number') t.wrongs = 0;
+    if(typeof t.mastered !== 'boolean') t.mastered = false;
+  });
+  ensureTypoLabs();
+  /* Older builds defaulted every word to “第 1 次默错”. Words that were never actually wrong go back to 0. */
+  if(!STORE.typoRoundMig){
+    STORE.typos.forEach(t => {
+      if(Number(t.wrongRound) === 1 && !(Number(t.wrongs) > 0) && !(Array.isArray(t.history) && t.history.length)) t.wrongRound = 0;
+    });
+    STORE.typoRoundMig = true;
+    save();
+  }
+  if(!STORE.typosSeeded && STORE.typos.length === 0){
+    const libId = STORE.typoLibs[0].id;
+    DEFAULT_TYPOS.forEach(x => STORE.typos.push({
+      id: uid(), lib: libId, word: x.word, pinyin: x.pinyin, note: '',
+      mastered: false, createdAt: todayStr(), lastWrite: '', writes: 0, wrongs: 0, wrongRound: 0, history: []
+    }));
+    STORE.typosSeeded = true;
+    save();
+  }
+}
+
+function typoMatch(t, q){
+  if(!q) return true;
+  return (t.word + ' ' + (t.pinyin || '') + ' ' + (t.note || '')).toLowerCase().indexOf(q) >= 0;
+}
+
+function typoRowHTML(t, opts){
+  opts = opts || {};
+  const sel = TYPO_SEL.has(t.id);
+  return '<div class="typo-card' + (sel ? ' sel' : '') + (opts.mastered ? ' mst' : '') + '" data-id="' + t.id + '">' +
+    (opts.mastered ? '' : '<input type="checkbox" class="ty-check" data-sel="' + t.id + '"' + (sel ? ' checked' : '') + '>') +
+    '<div class="ty-word">' + esc(t.word) + '</div>' +
+    '<div class="ty-pin">' + esc(t.pinyin || '—') + '</div>' +
+    (t.mastered
+      ? '<button class="chip ty-st on" data-ty-master="' + t.id + '" title="点一下改为未掌握">✓ 已掌握</button>'
+      : '<button class="chip ty-st" data-ty-master="' + t.id + '" title="点一下标记为已掌握">未掌握</button>') +
+    '<div class="ty-meta">' +
+      '<span class="ty-d">最近：' + esc(t.lastWrite || '—') + '</span>' +
+      '<label class="ty-d ty-round-lab">' +
+        '<select class="ty-round" data-round="' + t.id + '">' +
+          [0,1,2,3,4,5].map(n => '<option value="' + n + '"' + ((Number(t.wrongRound) || 0) === n ? ' selected' : '') + '>' + n + '</option>').join('') +
+        '</select>次默错' + ((Number(t.wrongRound) || 0) === 0 ? '<span style="color:#B9B0A2;">（还没默错）</span>' : '') + '</label>' +
+      (t.wrongs ? '<span class="ty-d">（累计 ' + (t.wrongs || 0) + ' 次）</span>' : '') +
+      (t.note ? '<span class="ty-d ty-note">' + esc(t.note) + '</span>' : '') +
+    '</div>' +
+    '<div class="ty-acts">' +
+      '<button class="btn sm ghost" data-ty-edit="' + t.id + '">✎</button>' +
+      '<button class="btn sm ghost" data-ty-del="' + t.id + '" style="color:#B04A2C;">🗑</button>' +
+    '</div>' +
+  '</div>';
+}
+
+function renderTypoLibSelect(){
+  const sel = document.getElementById('typoLibSelect');
+  if(!sel) return;
+  ensureTypoLabs();
+  sel.innerHTML = '<option value="all"' + (STORE.typoLibSel === 'all' ? ' selected' : '') + '>总字库（' + STORE.typos.length + '）</option>' +
+    STORE.typoLibs.map(l =>
+    '<option value="' + esc(l.id) + '"' + (l.id === STORE.typoLibSel ? ' selected' : '') + '>' +
+    esc(l.name) + '（' + STORE.typos.filter(t => t.lib === l.id).length + '）</option>').join('');
+}
+
+function renderTypos(){
+  ensureTypos();
+  const grid = document.getElementById('typoList');
+  if(!grid) return;
+  renderTypoLibSelect();
+  const lib = currentLib().id;
+  const all = lib === 'all' ? STORE.typos.slice() : STORE.typos.filter(t => t.lib === lib);
+  const q = (document.getElementById('typoSearch').value || '').trim().toLowerCase();
+  const roundSrc = document.getElementById('typoRoundFilter');
+  const round = roundSrc ? roundSrc.value : 'all';
+
+  document.getElementById('tyTotal').textContent = all.length;
+  const charCount = all.reduce((n, t) => n + Array.from(t.word).length, 0);
+  const sum = document.getElementById('typoSummary');
+  if(sum){
+    sum.innerHTML = '本词库共 <b>' + all.length + '</b> 个词、<b>' + charCount + '</b> 个字　·　未掌握 <b>' + all.filter(t => !t.mastered).length + '</b> 个　·　已掌握 <b>' + all.filter(t => t.mastered).length + '</b> 个';
+  }
+  const ml = document.getElementById('btnTypoMasterList');
+  if(ml) ml.textContent = '📚 已掌握词库（' + all.filter(t => t.mastered).length + '）';
+  document.getElementById('tyTodo').textContent = all.filter(t => !t.mastered).length;
+  document.getElementById('tyDone').textContent = all.filter(t => t.mastered).length;
+  document.getElementById('tyWrong').textContent = all.reduce((n, t) => n + (t.wrongs || 0), 0);
+
+  TYPO_SEL.forEach(id => {
+    const t = all.find(x => x.id === id);
+    if(!t || t.mastered) TYPO_SEL.delete(id);
+  });
+
+  const roundOk = t => round === 'all' || (Number(t.wrongRound) || 0) === Number(round);
+  const active = all.filter(t => !t.mastered && typoMatch(t, q) && roundOk(t));
+  const done = all.filter(t => t.mastered && typoMatch(t, q) && roundOk(t));
+
+  grid.innerHTML = active.length
+    ? active.map(t => typoRowHTML(t)).join('')
+    : '<div class="typo-empty">' + (all.filter(t => !t.mastered).length
+        ? (round !== 'all' ? '没有“第 ' + round + ' 次默错”的未掌握词语。' : '没有符合条件的未掌握词语。')
+        : (lib === 'all' ? '总字库里没有待掌握的字词了。' : '没有待掌握的字词了 —— 已掌握的词都在下面的「已掌握词库」里。')) + '</div>';
+
+  const mGrid = document.getElementById('typoMastered');
+  const mCount = document.getElementById('tyMasteredCount');
+  if(mCount) mCount.textContent = all.filter(t => t.mastered).length;
+  if(mGrid) mGrid.innerHTML = done.length
+    ? done.map(t => typoRowHTML(t, { mastered:true })).join('')
+    : '<div class="typo-empty" style="padding:12px;">已掌握的词会自动移到这里。点上面的「✓ 未掌握」标签就能标为掌握。</div>';
+
+  updateTypoQuizBtn();
+}
+
+function updateTypoQuizBtn(){
+  const b = document.getElementById('btnTypoQuiz');
+  if(!b) return;
+  b.textContent = '✏️ 看拼音写汉字' + (TYPO_SEL.size ? '（选中 ' + TYPO_SEL.size + ' 个）' : '（未选）');
+}
+
+/* --- pinyin --- */
+let PINYIN_READY = null;
+function loadPinyinPro(){
+  if(window.pinyinPro) return Promise.resolve(window.pinyinPro);
+  if(PINYIN_READY) return PINYIN_READY;
+  const urls = [
+    'https://cdn.jsdelivr.net/npm/pinyin-pro@3.26.0/dist/index.js',
+    'https://unpkg.com/pinyin-pro@3.26.0/dist/index.js'
+  ];
+  PINYIN_READY = new Promise((resolve, reject) => {
+    let i = 0;
+    const next = () => {
+      if(i >= urls.length) return reject(new Error('拼音库加载失败，请手动填写拼音'));
+      const sc = document.createElement('script');
+      sc.src = urls[i++];
+      sc.onload = () => window.pinyinPro ? resolve(window.pinyinPro) : reject(new Error('拼音库加载失败'));
+      sc.onerror = next;
+      document.head.appendChild(sc);
+    };
+    next();
+  });
+  return PINYIN_READY;
+}
+function hasCJK(w){ return /[\u4e00-\u9fff]/.test(String(w || '')); }
+
+function pinyinWithTimeout(){
+  return Promise.race([
+    loadPinyinPro(),
+    new Promise((_, rej) => setTimeout(() => rej(new Error('拼音库加载超时')), 12000))
+  ]);
+}
+
+function autoFillPinyin(){
+  const word = document.getElementById('tyWord').value.trim();
+  const pin = document.getElementById('tyPinyin');
+  const hint = document.getElementById('tyPinHint');
+  if(!word){ toast('先输入字词'); return; }
+  hint.textContent = '正在生成拼音…';
+  pinyinWithTimeout().then(lib => {
+    pin.value = hasCJK(word) ? lib.pinyin(word, { toneType:'symbol', type:'array', nonZh:'consecutive' }).join(' ').trim() : '';
+    hint.textContent = hasCJK(word) ? '已自动注音，可手动修改' : '英文词不需要拼音，可直接留空';
+  }).catch(e => { hint.textContent = e.message; });
+}
+
+/* --- batch add --- */
+function parseTypoLines(text){
+  const out = [];
+  const PIN = /^[a-zA-ZüÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜêĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ]+$/;
+  const norm = String(text || '')
+    .replace(/\u3000/g, ' ')      /* full-width space */
+    .replace(/\u00a0/g, ' ')      /* non-breaking space */
+    .replace(/\r/g, '');
+  norm.split(/\n+/).forEach(line => {
+    let l = line.replace(/^\s*(?:[①-⑳⑴-⒇㈠-㈩]|（\s*\d+\s*）|\(\s*\d+\s*\)|\d+[.、)])\s*/, '').trim();
+    if(!l) return;
+    if(l.indexOf('|') < 0 && l.indexOf('｜') < 0 && l.indexOf('\t') < 0){
+      if(/[、，,;；]/.test(l)){
+        l.split(/[、，,;；]+/).map(x => x.trim()).filter(Boolean).forEach(seg => pushSeg(seg));
+        return;
+      }
+    }
+    const f = l.split(/(?:\||｜|\t)+/).map(x => x.trim());
+    if(f.length >= 2 && f[1]){
+      if(f[0]) out.push({ word:f[0], pinyin:f[1], note:f[2] || '' });
+      return;
+    }
+    pushSeg(l);
+
+    function pushSeg(seg){
+      seg = seg.replace(/\s+/g, ' ').trim();
+      if(!seg) return;
+      /* 严格规则：每有一个空格就是一个独立词条，不做任何合并。
+         需要带拼音请用「词语 | 拼音」格式。 */
+      seg.split(' ').forEach(w => { if(w) out.push({ word:w, pinyin:'', note:'' }); });
+    }
+  });
+  return out;
+}
+
+function openTypoBatch(){
+  openModal({
+    title: '批量添加字词',
+    okText: '全部添加',
+    cancelText: '取消',
+    body:
+      '<div class="field"><label>每行一个，可带拼音和备注</label>' +
+        '<textarea id="tyBatchText" style="min-height:190px;" placeholder="已经 | yǐ jīng\n应该 | yīng gāi | 总把“该”写成“孩”\n挣扎\n耐心"></textarea>' +
+        '<div class="help">格式：词语 或 词语 | 拼音 | 备注（拼音留空会自动生成）。空格一律当分隔符：每有一个空格就是一个词条。需要拼音请用竖线：责备 | zé bèi。多个词也可以用换行、顿号、逗号、分号分隔。</div>' +
+        '<div class="help" id="tyBatchCount" style="margin-top:6px;color:#8A6A2A;"></div>' +
+        '<div class="help" id="tyBatchStatus"></div>' +
+      '</div>',
+    onSubmit: () => {
+      const items = parseTypoLines(document.getElementById('tyBatchText').value);
+      const status = document.getElementById('tyBatchStatus');
+      if(!items.length){ toast('没有读到字词'); return false; }
+      const existing = new Set(STORE.typos.map(t => t.word));
+      const fresh = [];
+      let dup = 0;
+      items.forEach(it => {
+        if(existing.has(it.word)){ dup++; return; }
+        existing.add(it.word); fresh.push(it);
+      });
+      if(!fresh.length){ toast('这些词都已经在字库里了'); return false; }
+      const missing = fresh.filter(x => !x.pinyin);
+      const finish = filled => {
+        const libId = addLibId();
+        fresh.forEach(it => STORE.typos.push({
+          id: uid(), lib: libId, word: it.word, pinyin: it.pinyin, note: it.note,
+          mastered: false, createdAt: todayStr(), lastWrite: '', writes: 0, wrongs: 0, wrongRound: 0, history: []
+        }));
+        if(!STORE.typosSeeded){ STORE.typosSeeded = true; }
+        save(); renderTypos(); closeModal();
+        toast('已添加 ' + fresh.length + ' 个' + (dup ? '（跳过重复 ' + dup + ' 个）' : '') + (filled ? '，自动注音 ' + filled + ' 个' : ''));
+      };
+      if(missing.length){
+        status.textContent = '正在自动注音 ' + missing.length + ' 个…';
+        pinyinWithTimeout().then(lib => {
+          const nCJK = missing.filter(it => hasCJK(it.word)).length;
+          missing.forEach(it => { it.pinyin = hasCJK(it.word) ? lib.pinyin(it.word, { toneType:'symbol', type:'array', nonZh:'consecutive' }).join(' ').trim() : ''; });
+          finish(nCJK);
+        }).catch(() => {
+          status.textContent = '拼音库没加载出来，先添加，之后再编辑补拼音。';
+          finish(0);
+        });
+        return false; /* stay open until the async work finishes */
+      }
+      finish(0);
+      return false;
+    },
+    onOpen: () => {
+      const ta = document.getElementById('tyBatchText');
+      const cnt = document.getElementById('tyBatchCount');
+      const upd = () => {
+        const items = parseTypoLines(ta.value);
+        cnt.textContent = items.length
+          ? '将添加 ' + items.length + ' 个词条：' + items.slice(0, 6).map(x => x.word).join('、') + (items.length > 6 ? ' …' : '')
+          : '';
+      };
+      ta.addEventListener('input', upd);
+      upd();
+    }
+  });
+}
+
+/* --- add / edit --- */
+function openTypoForm(id){
+  const t = id ? STORE.typos.find(x => x.id === id) : null;
+  openModal({
+    title: t ? '编辑字词' : '添加字词',
+    okText: t ? '保存' : '添加',
+    cancelText: '取消',
+    body:
+      '<div class="field-row">' +
+        '<div class="field"><label>字词（这里只加一条；一次加多个词请用「批量添加」，空格会被拆成独立词条）</label><input id="tyWord" value="' + esc(t ? t.word : '') + '" placeholder="e.g. 已经"></div>' +
+        '<div class="field"><label>拼音（可自动生成）</label><input id="tyPinyin" value="' + esc(t ? t.pinyin : '') + '" placeholder="e.g. yǐ jīng">' +
+          '<div class="help" id="tyPinHint" style="margin-top:6px;"><button type="button" class="btn sm ghost" id="tyAutoPin">自动注音</button></div></div>' +
+      '</div>' +
+      '<div class="field"><label>备注（可选，如：总把“已”写成“己”）</label><input id="tyNote" value="' + esc(t ? (t.note || '') : '') + '" placeholder="写错的方式 / 记忆口诀"></div>' +
+      '<div class="field"><label><input type="checkbox" id="tyMastered"' + (t && t.mastered ? ' checked' : '') + ' style="width:auto;margin-right:6px;"> 已经掌握（不再出现在待复习统计里）</label></div>',
+    onOpen: () => {
+      const b = document.getElementById('tyAutoPin');
+      if(b) b.onclick = autoFillPinyin;
+      const w = document.getElementById('tyWord');
+      if(w) w.addEventListener('blur', () => {
+        const p = document.getElementById('tyPinyin');
+        if(w.value.trim() && !p.value.trim()) autoFillPinyin();
+      });
+    },
+    onSubmit: () => {
+      const word = document.getElementById('tyWord').value.trim();
+      const pinyin = document.getElementById('tyPinyin').value.trim();
+      const note = document.getElementById('tyNote').value.trim();
+      const mastered = document.getElementById('tyMastered').checked;
+      if(!word){ toast('请填写字词'); return false; }
+      /* Several words typed in one field -> one entry each */
+      const multi = parseTypoLines(document.getElementById('tyWord').value);
+      if(!t && multi.length > 1){
+        const existing = new Set(STORE.typos.map(x => x.word));
+        const fresh = multi.filter(x => { if(existing.has(x.word)) return false; existing.add(x.word); return true; });
+        if(!fresh.length){ toast('这些词都已在字库里'); return false; }
+        const missing = fresh.filter(x => !x.pinyin);
+        const finish = filled => {
+          const libId = addLibId();
+          fresh.forEach(it => STORE.typos.push({
+            id: uid(), lib: libId, word: it.word, pinyin: it.pinyin, note: '',
+            mastered: false, createdAt: todayStr(), lastWrite: '', writes: 0, wrongs: 0, wrongRound: 0, history: []
+          }));
+          STORE.typosSeeded = true; save(); renderTypos(); closeModal();
+          toast('已添加 ' + fresh.length + ' 个词条' + (filled ? '，自动注音 ' + filled + ' 个' : '') +
+        (currentLib().id === 'all' ? '（总字库里添加的词会进默认词库）' : ''));
+        };
+        if(missing.length){
+          pinyinWithTimeout().then(lib => {
+            const nCJK = missing.filter(it => hasCJK(it.word)).length;
+            missing.forEach(it => { it.pinyin = hasCJK(it.word) ? lib.pinyin(it.word, { toneType:'symbol', type:'array', nonZh:'consecutive' }).join(' ').trim() : ''; });
+            finish(nCJK);
+          }).catch(() => finish(0));
+          return false;
+        }
+        finish(0);
+        return false;
+      }
+      if(t){
+        t.word = word; t.pinyin = pinyin; t.note = note; t.mastered = mastered;
+      }else{
+        STORE.typos.push({
+          id: uid(), lib: addLibId(), word, pinyin, note, mastered,
+          createdAt: todayStr(), lastWrite: '', writes: 0, wrongs: 0, wrongRound: 0, history: []
+        });
+      }
+      save(); renderTypos();
+      toast(t ? '已保存 ✓' : '已加入字库 ✓');
+      return true;
+    }
+  });
+}
+
+/* --- record one dictation --- */
+function recordTypo(t, ok, typed){
+  t.writes = (t.writes || 0) + 1;
+  t.lastWrite = todayStr();
+  t.history = t.history || [];
+  t.history.push({ d: todayStr(), ok: !!ok, typed: typed || '' });
+  if(ok){
+    /* keep the manual flag, but a correct write is noted */
+  }else{
+    t.wrongs = (t.wrongs || 0) + 1;
+    t.wrongRound = Math.min(5, (Number(t.wrongRound) || 0) + 1);
+    t.mastered = false;
+  }
+  save();
+}
+
+/* --- quiz: pinyin shown, write the characters --- */
+function openTypoQuiz(){
+  if(!TYPO_SEL.size){ toast('先勾选要默写的字词'); return; }
+  const items = [...TYPO_SEL].map(id => STORE.typos.find(t => t.id === id)).filter(Boolean);
+  if(!items.length){ toast('没有可用的字词'); return; }
+  openModal({
+    title: '看拼音写汉字（' + items.length + ' 题）',
+    okText: '检查答案',
+    cancelText: '关闭',
+    body:
+      '<div class="help" style="margin-bottom:10px;">根据拼音写出汉字，写完点“检查答案”。答错的会记一次默错，并自动取消“已掌握”。</div>' +
+      items.map((t, i) =>
+        '<div class="ty-q" data-qid="' + t.id + '">' +
+          '<div class="pin">' + (i + 1) + '. ' + esc(t.pinyin || '（未填拼音）') + '</div>' +
+          '<input class="ty-ans" autocomplete="off" placeholder="写汉字">' +
+          '<div class="res"></div>' +
+        '</div>').join(''),
+    onSubmit: () => {
+      let right = 0;
+      items.forEach(t => {
+        const box = document.querySelector('[data-qid="' + t.id + '"]');
+        if(!box) return;
+        const inp = box.querySelector('.ty-ans');
+        const res = box.querySelector('.res');
+        const typed = inp.value.replace(/\s+/g, '').trim();
+        if(!typed){ res.className = 'res'; res.textContent = '（没写）'; return; }
+        const ok = typed === t.word;
+        if(ok) right++;
+        res.className = 'res ' + (ok ? 'ok' : 'no');
+        res.textContent = ok ? '✓ 正确' : '✗ 应为：' + t.word;
+        recordTypo(t, ok, typed);
+      });
+      renderTypos();
+      toast('答对 ' + right + ' / ' + items.length + ' ✓');
+      return false; /* keep the sheet open so mistakes can be read */
+    }
+  });
+}
+
+/* --- printable dictation sheet --- */
+function printTypoSheet(){
+  if(!TYPO_SEL.size){ toast('先勾选要默写的词语'); return; }
+  const items = [...TYPO_SEL].map(id => STORE.typos.find(t => t.id === id)).filter(Boolean);
+  if(!items.length){ toast('没有可用的词语'); return; }
+  const area = document.getElementById('printArea');
+  // 逐行排布：整行都是 1–2 字词时放 6 个；该行出现 3 字及以上词时放 5 个
+  const rows = [];
+  let cur = [], cap = 6;
+  items.forEach(t => {
+    const need = Array.from(t.word).length <= 2 ? 6 : 5;
+    if(cur.length && cur.length + 1 > Math.min(cap, need)){ rows.push({cap, items: cur}); cur = []; cap = 6; }
+    if(!cur.length) cap = need; else cap = Math.min(cap, need);
+    cur.push(t);
+  });
+  if(cur.length) rows.push({cap, items: cur});
+
+  const cellHTML = t => {
+    const chars = Array.from(t.word);
+    return '<div class="ps-cell"><div class="ps-pin">' + esc(t.pinyin || '　') + '</div>' +
+      '<div class="ps-boxes">' + chars.map(() => '<span class="ps-box"></span>').join('') + '</div></div>';
+  };
+  area.innerHTML =
+    '<div class="ps-head"><div class="ps-title">看拼音写汉字 · 默写纸</div>' +
+      '<div class="ps-sub">姓名：____________　　日期：' + todayStr() + '　　共 ' + items.length + ' 个词</div></div>' +
+    '<div class="ps-rows">' + rows.map(r =>
+      '<div class="ps-row" style="grid-template-columns:repeat(' + r.cap + ',1fr);">' + r.items.map(cellHTML).join('') + '</div>'
+    ).join('') + '</div>' +
+    '<div class="ps-fix">' +
+      '<div class="ps-fix-title">订正区（把写错的字在下面的格子里再写一遍）</div>' +
+      Array.from({length: 5}).map(() =>
+        '<div class="ps-fix-row">' + '<span class="ps-box"></span>'.repeat(12) + '</div>'
+      ).join('') +
+    '</div>' +
+    '<div class="ps-foot">写完后由家长或老师对照字库检查，写错的字写进上面的订正区。</div>';
+  window.print();
+}
+
+/* --- wiring --- */
+(document.getElementById('typoSearch') || {addEventListener(){}}).addEventListener('input', renderTypos);
+(document.getElementById('typoRoundFilter') || {addEventListener(){}}).addEventListener('change', renderTypos);
+
+document.getElementById('typoLibSelect').addEventListener('change', e => {
+  STORE.typoLibSel = e.target.value;
+  TYPO_SEL.clear();
+  save(); renderTypos();
+});
+
+document.getElementById('btnTypoLibNew').onclick = () => {
+  openModal({
+    title: '新建词库',
+    okText: '创建',
+    cancelText: '取消',
+    body: '<div class="field"><label>词库名称</label><input id="newLibName" placeholder="e.g. 语文第一单元 / 三年级英语单词"></div>' +
+      '<div class="help">新词库建好后会自动切换过去，之后添加的词都会进这个库。</div>',
+    onSubmit: () => {
+      const name = document.getElementById('newLibName').value.trim();
+      if(!name){ toast('请填写名称'); return false; }
+      const lib = { id: 'lib-' + uid(), name, createdAt: todayStr() };
+      STORE.typoLibs.push(lib);
+      STORE.typoLibSel = lib.id;
+      TYPO_SEL.clear();
+      save(); renderTypos();
+      toast('已创建「' + name + '」 ✓');
+      return true;
+    }
+  });
+};
+
+function openLibManager(){
+  ensureTypoLabs();
+  const body = '<div class="ty-lib-list">' + STORE.typoLibs.map(l =>
+      '<div class="ty-lib-row" data-lib="' + esc(l.id) + '">' +
+        '<input class="ty-lib-inp" data-lib-input="' + esc(l.id) + '" value="' + esc(l.name) + '">' +
+        '<span class="ty-d">' + STORE.typos.filter(t => t.lib === l.id).length + ' 词</span>' +
+        '<button class="btn sm ghost" data-lib-save="' + esc(l.id) + '">保存名称</button>' +
+        (STORE.typoLibs.length > 1 ? '<button class="btn sm ghost" data-lib-del="' + esc(l.id) + '" style="color:#B04A2C;">🗑</button>' : '') +
+      '</div>').join('') + '</div>' +
+    '<div class="help" style="margin-top:10px;">改完名字点「保存名称」即可；删除词库时里面的词会移到默认词库。</div>' +
+    '<div style="margin-top:14px;"><button class="btn sm ghost" id="btnResetRounds" style="color:#B04A2C;">全部重置默错次数为第 0 次</button></div>';
+  openModal({ title:'词库管理（改名 / 删除）', okText:'', closeText:'关闭', body });
+  document.getElementById('modalBody').onclick = ev => {
+    const sv = ev.target.closest('[data-lib-save]');
+    if(sv){
+      const lib = STORE.typoLibs.find(l => l.id === sv.dataset.libSave);
+      const inp = document.querySelector('[data-lib-input="' + lib.id + '"]');
+      const name = (inp ? inp.value : '').trim();
+      if(!lib || !name){ toast('名称不能为空'); return; }
+      lib.name = name;
+      save(); renderTypos(); openLibManager();
+      toast('已改名为「' + name + '」 ✓');
+      return;
+    }
+    const rr = ev.target.closest('#btnResetRounds');
+    if(rr){
+      if(confirm('把当前词库里所有词的“第几次默错”都改回第 0 次？')){
+        const lib = currentLib().id;
+        STORE.typos.forEach(t => { if(lib === 'all' || t.lib === lib) t.wrongRound = 0; });
+        save(); closeModal(); renderTypos(); toast('已全部重置为第 0 次');
+      }
+      return;
+    }
+    const dl = ev.target.closest('[data-lib-del]');
+    if(dl){
+      const lib = STORE.typoLibs.find(l => l.id === dl.dataset.libDel);
+      if(lib && confirm('删除词库「' + lib.name + '」？里面的词会移到默认词库。')){
+        const fallback = STORE.typoLibs.find(l => l.id !== lib.id).id;
+        STORE.typos.forEach(t => { if(t.lib === lib.id) t.lib = fallback; });
+        STORE.typoLibs = STORE.typoLibs.filter(l => l.id !== lib.id);
+        if(STORE.typoLibSel === lib.id) STORE.typoLibSel = fallback;
+        TYPO_SEL.clear();
+        save(); renderTypoLibSelect(); renderTypos(); openLibManager();
+        toast('词库已删除');
+      }
+    }
+  };
+}
+document.getElementById('btnTypoLibManage').onclick = openLibManager;
+
+document.getElementById('btnTypoAdd').onclick = () => openTypoForm(null);
+document.getElementById('btnTypoBatch').onclick = openTypoBatch;
+document.getElementById('btnTypoSelAll').onclick = () => {
+  const lib = currentLib().id;
+  const q = (document.getElementById('typoSearch').value || '').trim().toLowerCase();
+  const rf = document.getElementById('typoRoundFilter');
+  const round = rf ? rf.value : 'all';
+  STORE.typos.filter(t => (lib === 'all' || t.lib === lib) && !t.mastered && typoMatch(t, q) &&
+      (round === 'all' || (Number(t.wrongRound) || 0) === Number(round)))
+    .forEach(t => TYPO_SEL.add(t.id));
+  renderTypos();
+};
+document.getElementById('btnTypoSelNone').onclick = () => { TYPO_SEL.clear(); renderTypos(); };
+document.getElementById('btnTypoBatchRound').onclick = () => {
+  if(!TYPO_SEL.size){ toast('先勾选要设置的词'); return; }
+  openModal({
+    title: '批量设置「第几次默错」',
+    okText: '应用到选中的词',
+    cancelText: '取消',
+    body:
+      '<div class="field"><label>选中的 ' + TYPO_SEL.size + ' 个词统一设为</label>' +
+        '<select id="bulkRound">' + [0,1,2,3,4,5].map(n => '<option value="' + n + '">第 ' + n + ' 次默错</option>').join('') + '</select></div>' +
+      '<div class="help">只改“第几次默错”，不会改动累计默错次数和历史记录。</div>',
+    onSubmit: () => {
+      const v = Number(document.getElementById('bulkRound').value) || 0;
+      let n = 0;
+      STORE.typos.forEach(t => { if(TYPO_SEL.has(t.id)){ t.wrongRound = v; n++; } });
+      save(); renderTypos();
+      toast('已把 ' + n + ' 个词设为第 ' + v + ' 次默错');
+      return true;
+    }
+  });
+};
+document.getElementById('btnTypoMasterList').onclick = () => {
+  const lib = currentLib();
+  const list = STORE.typos.filter(t => (lib.id === 'all' || t.lib === lib.id) && t.mastered);
+  if(!list.length){ toast('这个词库里还没有已掌握的词'); return; }
+  openModal({
+    title: '已掌握词库 · ' + lib.name,
+    okText: '',
+    closeText: '关闭',
+    body:
+      '<div style="margin-bottom:10px;font-size:13px;color:#7A7167;">共 ' + list.length + ' 个词、' + list.reduce((n, t) => n + Array.from(t.word).length, 0) + ' 个字</div>' +
+      '<div class="ty-hist">' + list.map(t =>
+        '<div><b>' + esc(t.word) + '</b>' + esc(t.pinyin || '') + '　<span style="color:#8A8A8A;">最近 ' + esc(t.lastWrite || '—') + ' · 默错 ' + (t.wrongs || 0) + ' · 默写 ' + (t.writes || 0) + '</span></div>').join('') + '</div>' +
+      '<div class="help" style="margin-top:10px;">在页面下方的「已掌握词库」列表里，点「✓ 已掌握」可以把它退回到未掌握。</div>'
+  });
+};
+document.getElementById('btnToggleMastered').onclick = () => {
+  const box = document.getElementById('typoMastered');
+  const btn = document.getElementById('btnToggleMastered');
+  const hidden = box.style.display === 'none';
+  box.style.display = hidden ? '' : 'none';
+  btn.textContent = hidden ? '收起' : '展开';
+};
+document.getElementById('btnTypoQuiz').onclick = openTypoQuiz;
+document.getElementById('btnTypoPrint').onclick = printTypoSheet;
+document.getElementById('typoList').addEventListener('change', e => {
+  const rd = e.target.closest('[data-round]');
+  if(!rd) return;
+  const t = STORE.typos.find(x => x.id === rd.dataset.round);
+  if(t){
+    t.wrongRound = Number(rd.value) || 0;
+    save();
+    toast(t.wrongRound ? '已记为第 ' + t.wrongRound + ' 次默错' : '已改回“还没默错”');
+  }
+});
+document.getElementById('typoList').addEventListener('click', e => {
+  const sel = e.target.closest('[data-sel]');
+  if(sel){
+    const id = sel.dataset.sel;
+    if(sel.checked) TYPO_SEL.add(id); else TYPO_SEL.delete(id);
+    const card = sel.closest('.typo-card');
+    if(card) card.classList.toggle('sel', sel.checked);
+    updateTypoQuizBtn();
+    return;
+  }
+  const m = e.target.closest('[data-ty-master]');
+  if(m){
+    const t = STORE.typos.find(x => x.id === m.dataset.tyMaster);
+    if(t){
+      t.mastered = !t.mastered;
+      if(t.mastered){ TYPO_SEL.delete(t.id); toast('已移入「已掌握词库」 ✓'); }
+      else toast('已移回未掌握');
+      save(); renderTypos();
+    }
+    return;
+  }
+  const ed = e.target.closest('[data-ty-edit]');
+  if(ed){ openTypoForm(ed.dataset.tyEdit); return; }
+  const del = e.target.closest('[data-ty-del]');
+  if(del){
+    const t = STORE.typos.find(x => x.id === del.dataset.tyDel);
+    if(t && confirm('删除「' + t.word + '」及其默写记录？')){
+      STORE.typos = STORE.typos.filter(x => x.id !== t.id);
+      TYPO_SEL.delete(t.id);
+      save(); renderTypos(); toast('已删除');
+    }
+  }
+});
 
 /* ==========================================================================
    Import / export
    ========================================================================== */
 document.getElementById('btnExport').onclick = () => {
   const blob = new Blob([JSON.stringify({
-    app:'kids-learning-hub', version:3, exportedAt:new Date().toISOString(),
-    notes: STORE.notes, mistakes: STORE.mistakes
+    app:'kids-learning-hub', version:4, exportedAt:new Date().toISOString(),
+    notes: STORE.notes, mistakes: STORE.mistakes, typos: STORE.typos, typoLibs: STORE.typoLibs, kpLib: STORE.kpLib, reasonLib: STORE.reasonLib
   }, null, 2)], { type:'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -1892,6 +3633,8 @@ function doImport(file){
       if(!confirm('Importing will replace your current notes and mistake book. Continue?')) return;
       STORE.notes = p.notes.map(x => Object.assign({ id: uid() }, x));
       STORE.mistakes = (Array.isArray(p.mistakes) ? p.mistakes : []).map(x => Object.assign({ id: uid(), status: x.status || 'new' }, x));
+      if(Array.isArray(p.typos)){ STORE.typos = p.typos.map(x => Object.assign({ id: uid(), history: [], writes: 0, wrongs: 0, mastered: false, wrongRound: 0 }, x)); STORE.typosSeeded = true; }
+      if(Array.isArray(p.typoLibs)) STORE.typoLibs = p.typoLibs;
       STORE.seeded = true;
       STORE.seedVersion = SEED_VERSION;
       save();
@@ -1929,6 +3672,7 @@ mountCapy();
 SUBJECT_KEYS.forEach(renderSubject);
 renderHome();
 renderMistakes();
+renderTypos();
 
 (function initView(){
   const v = location.hash.replace('#','');
