@@ -683,6 +683,9 @@ button{cursor:pointer;}
       <button class="btn ghost" id="btnTypoPrint">🖨️ 打印默写纸</button>
       <button class="btn ghost" id="btnTypoMasterList">📚 已掌握词库</button>
       <button class="btn ghost" id="btnTypoBatchRound">🎯 批量设默错次数</button>
+      <button class="btn ghost" id="btnTypoExport" title="把词库存成 JSON 文件，换电脑/换网址后可导入">⬇️ 导出词库</button>
+      <button class="btn ghost" id="btnTypoImport" title="从 JSON 文件恢复词库">⬆️ 导入词库</button>
+      <input type="file" id="typoImportFile" accept=".json,.txt,application/json,text/plain" style="display:none;">
     </div>
 
     <div class="typo-grid" id="typoList"></div>
@@ -3502,6 +3505,154 @@ function openLibManager(){
   };
 }
 document.getElementById('btnTypoLibManage').onclick = openLibManager;
+
+/* ---- 词库导出 / 导入（解决换域名、换电脑后本地数据丢失） ---- */
+function exportTypoLibs(){
+  ensureTypos();
+  const data = {
+    app: 'LittleLearningHub',
+    type: 'typo-library',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    typoLibs: STORE.typoLibs,
+    typoLibSel: STORE.typoLibSel,
+    typos: STORE.typos
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const d = new Date();
+  const stamp = d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = '错别字词库_' + stamp + '.json';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 600);
+  toast('已导出 ' + STORE.typos.length + ' 个词，可在另一台设备导入');
+}
+
+function normalizeImportedTypo(raw){
+  const t = raw && typeof raw === 'object' ? raw : {};
+  const pick = (v, d) => (v === undefined || v === null ? d : v);
+  return {
+    id: typeof t.id === 'string' && t.id ? t.id : uid(),
+    lib: typeof t.lib === 'string' ? t.lib : '',
+    word: String(t.word || '').trim(),
+    pinyin: String(t.pinyin || ''),
+    note: String(t.note || ''),
+    mastered: !!t.mastered,
+    createdAt: pick(t.createdAt, todayStr()),
+    lastWrite: pick(t.lastWrite, ''),
+    writes: Number(t.writes) || 0,
+    wrongs: Number(t.wrongs) || 0,
+    wrongRound: Number(t.wrongRound) || 0,
+    history: Array.isArray(t.history) ? t.history : []
+  };
+}
+
+function applyImportedTypoLib(data, mode){
+  ensureTypos();
+  const incomingLibs = (Array.isArray(data.typoLibs) ? data.typoLibs : [])
+    .filter(l => l && l.id && l.id !== 'all' && l.name)
+    .map(l => ({ id: l.id, name: String(l.name), createdAt: l.createdAt || todayStr() }));
+  const incomingTypos = (Array.isArray(data.typos) ? data.typos : [])
+    .map(normalizeImportedTypo)
+    .filter(t => t.word);
+
+  if(mode === 'replace'){
+    STORE.typoLibs = incomingLibs.length ? incomingLibs : [{ id: 'lib-default', name: '默认词库', createdAt: todayStr() }];
+    STORE.typos = incomingTypos;
+    STORE.typoLibSel = STORE.typoLibs[0].id;
+  } else {
+    const libIds = STORE.typoLibs.map(l => l.id);
+    incomingLibs.forEach(l => { if(libIds.indexOf(l.id) < 0){ STORE.typoLibs.push(l); libIds.push(l.id); } });
+    const existing = new Set(STORE.typos.map(t => (t.lib || '') + '|' + t.word));
+    incomingTypos.forEach(t => {
+      if(existing.has((t.lib || '') + '|' + t.word)) return;
+      STORE.typos.push(t);
+      existing.add((t.lib || '') + '|' + t.word);
+    });
+  }
+
+  /* 词库里没有归属的词，落回第一个词库 */
+  ensureTypoLabs();
+  STORE.typosSeeded = true;
+  TYPO_SEL.clear();
+  save();
+  renderTypoLibSelect();
+  renderTypos();
+}
+
+function parseImportPayload(text){
+  const s = String(text || '').replace(/^\uFEFF/, '').trim();
+  if(!s) return { error: '文件是空的' };
+  if(s.charAt(0) === '<') return { error: '你选的是网页文件（.html），不是词库备份。请选文件名以「错别字词库_」开头的 .json 文件。' };
+  let data = null;
+  try { data = JSON.parse(s); } catch(e){
+    const i = s.indexOf('{'), j = s.lastIndexOf('}');
+    if(i >= 0 && j > i){ try { data = JSON.parse(s.slice(i, j + 1)); } catch(_){} }
+  }
+  if(data && Array.isArray(data.typos)) return { data };
+  /* 兜底：纯文本词表，一行一个或用空格/顿号分隔，也支持「词语 | 拼音」 */
+  const words = parseTypoLines(s);
+  if(words.length) return { words };
+  return { error: '文件里没有可识别的词库数据（既不是 JSON 备份，也不是词表）' };
+}
+
+function applyImportedWords(list){
+  ensureTypos();
+  const libId = STORE.typoLibs[0].id;
+  const existing = new Set(STORE.typos.map(t => (t.lib || '') + '|' + t.word));
+  let added = 0;
+  list.forEach(w => {
+    const word = String(w.word || '').trim();
+    if(!word || existing.has(libId + '|' + word)) return;
+    STORE.typos.push({
+      id: uid(), lib: libId, word, pinyin: w.pinyin || '', note: w.note || '',
+      mastered: false, createdAt: todayStr(), lastWrite: '', writes: 0, wrongs: 0, wrongRound: 0, history: []
+    });
+    existing.add(libId + '|' + word);
+    added++;
+  });
+  STORE.typosSeeded = true;
+  TYPO_SEL.clear();
+  save(); renderTypoLibSelect(); renderTypos();
+  return added;
+}
+
+function importTypoLibFile(file){
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    const parsed = parseImportPayload(reader.result);
+    if(parsed.error){ toast(parsed.error); return; }
+
+    if(parsed.words){
+      const added = applyImportedWords(parsed.words);
+      toast(added ? ('已按词表导入 ' + added + ' 个词') : '这些词本地都有，无需重复导入');
+      return;
+    }
+
+    const data = parsed.data;
+    const incomingCount = data.typos.filter(t => t && String(t.word || '').trim()).length;
+    if(!incomingCount){ toast('文件里没有可导入的词'); return; }
+    const hasLocal = STORE.typos.length > 0;
+    const replace = hasLocal ? confirm('本地已有 ' + STORE.typos.length + ' 个词。\n\n点“确定”= 用文件里的 ' + incomingCount + ' 个词覆盖现有词库；\n点“取消”= 合并导入（同词库同词自动跳过）。') : true;
+    applyImportedTypoLib(data, (hasLocal && replace) ? 'replace' : 'merge');
+    toast('导入完成：' + (replace ? '覆盖为 ' : '合并后共 ') + STORE.typos.length + ' 个词');
+  };
+  reader.onerror = () => toast('读取文件失败，请重试');
+  reader.readAsText(file);
+}
+
+document.getElementById('btnTypoExport').onclick = exportTypoLibs;
+document.getElementById('btnTypoImport').onclick = () => {
+    const f = document.getElementById('typoImportFile');
+    if(f){ f.value = ''; f.click(); }
+};
+document.getElementById('typoImportFile').addEventListener('change', e => {
+    const f = e.target.files && e.target.files[0];
+    importTypoLibFile(f);
+});
 
 document.getElementById('btnTypoAdd').onclick = () => openTypoForm(null);
 document.getElementById('btnTypoBatch').onclick = openTypoBatch;
